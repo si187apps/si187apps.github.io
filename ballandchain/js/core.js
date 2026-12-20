@@ -1,69 +1,63 @@
-// Pure logic for the Ball and Chain predictions page. No DOM access.
+// Pure grading logic for Ball and Chain. No DOM access, so it can be tested with `node --test`.
+// Rule: we grade what we actually said. Conditional calls are graded on what happened. Hedges are tagged.
 
-export function isLocked(fixture, nowMs) {
-  return nowMs >= Date.parse(fixture.kickoff);
+export const PTS = { exact: 3, result: 1, miss: 0 };
+
+export const outcome = (h, a) => (h > a ? 'H' : h < a ? 'A' : 'D');
+
+// The call that applies once any condition has been resolved.
+export const effective = c => (c.cond && c.cond.happened != null ? (c.cond.happened ? { ...c, ...c.cond.applied, call: null, alts: [] } : c) : c);
+
+export const scoreOpts = c => { const e = effective(c); return [e.call, ...(e.alts || [])].filter(Boolean); };
+export const outcomeOpts = c => {
+  const e = effective(c);
+  const set = new Set(e.picks && e.picks.length ? e.picks : scoreOpts(c).map(s => outcome(s.h, s.a)));
+  return [...set];
+};
+export const isHedge = c => { const e = effective(c); return (e.alts || []).length > 0 || (!e.call && (e.picks || []).length > 1); };
+export const isConditional = c => !!(c.cond && c.cond.happened != null);
+
+export function grade(c) {
+  if (!c.ft) return 'open';
+  if (scoreOpts(c).some(s => s.h === c.ft[0] && s.a === c.ft[1])) return 'exact';
+  return outcomeOpts(c).includes(outcome(c.ft[0], c.ft[1])) ? 'result' : 'miss';
 }
 
-function b64urlEncode(str) {
-  return btoa(str).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-}
-
-function b64urlDecode(str) {
-  const s = str.replace(/-/g, "+").replace(/_/g, "/");
-  return atob(s + "=".repeat((4 - (s.length % 4)) % 4));
-}
-
-export function encodeSlip(picks) {
-  const parts = picks.map((p) => (p.result ? `${p.id}:${p.result}` : `${p.id}:${p.h}-${p.a}`));
-  return b64urlEncode(parts.join(","));
-}
-
-export function decodeSlip(str, fixtures) {
-  if (typeof str !== "string" || !str) return null;
-  let raw;
-  try {
-    raw = b64urlDecode(str);
-  } catch (e) {
-    return null;
+export function tally(weeks) {
+  const t = { calls: 0, graded: 0, exact: 0, result: 0, miss: 0, home: 0, pts: 0, hedged: 0 };
+  for (const w of weeks) for (const c of w.calls) {
+    t.calls++;
+    if (!c.ft) continue;
+    t.graded++;
+    const g = grade(c);
+    t[g]++; t.pts += PTS[g];
+    if (c.ft[0] > c.ft[1]) t.home++;
+    if (g !== 'miss' && isHedge(c)) t.hedged++;
   }
-  const known = new Set(fixtures.map((f) => f.id));
-  const picks = [];
-  for (const part of raw.split(",")) {
-    const m = /^([a-z0-9-]+):(?:([HDA])|(\d{1,2})-(\d{1,2}))$/.exec(part);
-    if (!m || !known.has(m[1])) continue;
-    picks.push(m[2] ? { id: m[1], result: m[2] } : { id: m[1], h: +m[3], a: +m[4] });
-  }
-  return picks.length ? picks : null;
+  t.right = t.exact + t.result;
+  return t;
 }
 
-export function resultOf(score) {
-  return score.h > score.a ? "H" : score.h < score.a ? "A" : "D";
+// ---- the chain: first miss snaps it, everything after goes dark ----
+export function chainStates(legs) {
+  let broken = false;
+  return legs.map(c => {
+    const g = grade(c);
+    if (broken) return 'dark';
+    if (g === 'miss') { broken = true; return 'snap'; }
+    return g === 'open' ? 'cyan' : 'gold';
+  });
 }
 
-export function scoreFixture(fixture, pick) {
-  if (!fixture.final) return null;
-  const actual = resultOf(fixture.final);
-  if (pick.result) return pick.result === actual ? 1 : 0;
-  if (pick.h === fixture.final.h && pick.a === fixture.final.a) return 3;
-  return resultOf(pick) === actual ? 1 : 0;
+export function chainSummary(legs) {
+  const st = chainStates(legs), n = legs.length;
+  const landed = st.filter(s => s === 'gold').length, open = st.filter(s => s === 'cyan').length, snapAt = st.indexOf('snap');
+  if (snapAt >= 0) return { st, landed, open, txt: `SNAPPED AT LINK ${snapAt + 1}`, short: `${landed}/${n}`, kind: 'snap' };
+  if (!open) return { st, landed, open, txt: `CHAIN LANDED · ${n} OF ${n}`, short: `${n}/${n}`, kind: 'gold' };
+  return { st, landed, open, txt: `${landed} OF ${n} LANDED · ${open} TO PLAY`, short: `${landed}/${n}`, kind: 'live' };
 }
 
-export function callsAsPicks(fixtures) {
-  return fixtures.map((f) => (f.call ? { id: f.id, h: f.call.h, a: f.call.a } : { id: f.id, result: f.result }));
-}
-
-export function scoreSummary(fixtures, picks) {
-  const byId = new Map(picks.map((p) => [p.id, p]));
-  let played = 0, correctResults = 0, exactScores = 0, points = 0;
-  for (const f of fixtures) {
-    if (!f.final) continue;
-    played++;
-    const p = byId.get(f.id);
-    if (!p) continue;
-    const s = scoreFixture(f, p);
-    points += s;
-    if (s >= 1) correctResults++;
-    if (s === 3) exactScores++;
-  }
-  return { played, total: fixtures.length, correctResults, exactScores, points };
-}
+export const shareCode = legs => legs.map(c => c.h).join('-');
+// "MCI-ARS-BHA" back to call ids (home team codes are unique within a gameweek)
+export const idsFromCode = (code, calls) =>
+  String(code || '').toUpperCase().split('-').map(h => calls.find(c => c.h === h)).filter(Boolean).map(c => c.id);
