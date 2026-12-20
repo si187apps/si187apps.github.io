@@ -1,5 +1,5 @@
-import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js';
-import { POLL_MS, matchLive, provisional, shouldPoll, legWord } from './live-core.js';
+import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js?v=9';
+import { POLL_MS, matchLive, provisional, shouldPoll, legWord } from './live-core.js?v=9';
 const $ = id => document.getElementById(id);
 const Q = new URLSearchParams(location.search);
 const PAGE = document.body.dataset.page;
