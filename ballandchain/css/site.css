@@ -697,3 +697,6 @@ h1,h2,h3,p{margin:0}
 .pwa-ic svg{width:24px;height:24px}
 .pwa-open{overflow:hidden}
 @media (min-width:1024px){.pc-lw{grid-template-rows:auto auto 1fr}}
+@media (max-width:1023px){.gt-r{grid-template-columns:72px 48px repeat(4,minmax(0,1fr)) 44px}}
+@media (max-width:1023px){.gt-h,.gt-h span{font-size:9px;letter-spacing:.02em}}
+@media (max-width:379px){.gt-r{grid-template-columns:62px 44px repeat(4,minmax(0,1fr)) 40px;padding:12px 10px}}
