@@ -123,3 +123,18 @@ export function lastWeek(prev) {
   const difTotal = graded && difs.length && difs.every(p => num(p.actual) != null) ? difs.reduce((t, p) => t + p.actual, 0) : null;
   return { gw: prev.gw, graded, coach, crowd, same, verdict, margin, difs, difTotal };
 }
+
+// Simon's own picks for the gameweek the Coach has just finished, with actual points where known.
+// Points come from his entry first, then the Coach's file. A pick the Coach does not list stays null
+// (the page says the points land after the final game). difTotal only when all of his picks have points.
+export function simonLast(cfg, prev) {
+  if (!isCoachFile(prev)) return null;
+  const sw = simonWeek(cfg, prev.gw);
+  if (!sw || (!sw.captain && !(sw.differentials && sw.differentials.length))) return null;
+  const find = x => [...prev.captains, ...(prev.differentials || [])].find(p => samePlayer(p, x)) || {};
+  const fill = x => { const hit = find(x); const a = actualFor(x, prev); return { ...hit, ...x, ...(a != null ? { actual: a } : {}) }; };
+  const captain = sw.captain ? fill(sw.captain) : null;
+  const difs = ((sw.differentials) || []).slice(0, 3).map(fill);
+  const difTotal = difs.length && difs.every(p => num(p.actual) != null) ? difs.reduce((t, p) => t + p.actual, 0) : null;
+  return { gw: prev.gw, captain, difs, difTotal };
+}

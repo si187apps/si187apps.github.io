@@ -166,3 +166,30 @@ test("lastWeek after results: Coach's captain v the most-owned captain, differen
   assert.equal(lastWeek({ ...prev, crowd_captain: { name: "B.Fernandes", actual: 3 } }).verdict, "level");
   assert.equal(lastWeek(null), null);
 });
+
+// ---- Simon's captain and 3 differentials head to head (fixture only, never real picks) ----
+import { simonLast } from "../js/coach-core.js";
+
+test("simonLast: Simon's captain and 3 differentials with actual points from the Coach file", () => {
+  const cfg = { weeks: [{ gw: 15, captain: { name: "Haaland", team: "MCI" }, differentials: [{ name: "McGinn", team: "AVL" }, { name: "Muniz", team: "FUL" }, { name: "Elanga", team: "NEW" }] }] };
+  const s = simonLast(cfg, gw15);
+  assert.equal(s.captain.actual, 6);
+  assert.deepEqual(s.difs.map(p => p.actual), [6, 2, 0]);
+  assert.equal(s.difTotal, 8);
+});
+
+test("simonLast: a player the Coach does not list stays without points, no total", () => {
+  const cfg = { weeks: [{ gw: 15, captain: { name: "Saka", team: "ARS" }, differentials: [{ name: "McGinn", team: "AVL" }, { name: "Nobody", team: "BHA" }] }] };
+  const s = simonLast(cfg, gw15);
+  assert.equal(s.captain.actual, undefined);
+  assert.equal(actualFor(cfg.weeks[0].captain, gw15), null);
+  assert.equal(s.difTotal, null);
+  assert.equal(simonLast(cfg, { ...gw15, gw: 14 }), null);
+});
+
+test("simonLast: his own actual wins, and an empty weeks list gives nothing", () => {
+  const cfg = { weeks: [{ gw: 15, captain: { name: "Saka", team: "ARS", actual: 9 } }] };
+  assert.equal(simonLast(cfg, gw15).captain.actual, 9);
+  assert.equal(simonLast({ weeks: [] }, gw15), null);
+  assert.equal(simonLast(null, gw15), null);
+});
