@@ -513,3 +513,28 @@ h1,h2,h3,p{margin:0}
     -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 90%,transparent),linear-gradient(180deg,transparent 0,#000 5%,#000 78%,transparent);
     mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 90%,transparent),linear-gradient(180deg,transparent 0,#000 5%,#000 78%,transparent)}
 }
+/* ---------- live scores (provisional overlay; the record stays official) ---------- */
+.tag-live{display:inline-flex;align-items:center;gap:4px;padding:4px;border-color:rgba(255,43,214,.6);color:#FFD2F3;background:rgba(255,43,214,.14)}
+.tag-live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mag);animation:lvpulse 1.4s ease-in-out infinite}
+@keyframes lvpulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.tag-live::before{animation:none}}
+.row.is-prov .r-sc{color:#fff}
+.is-prov .pk-k{font-weight:900}
+.pv-win .pk-k{color:var(--gold)} .pv-lose .pk-k{color:#FF8FE6}
+.pv-win.pk-exact .pk{border-color:var(--gold)}
+.st-sub{display:none}
+.vchip.v-prov{border:1px dashed var(--gold);color:var(--gold);background:transparent}
+.vchip.v-prov.v-exact{background:var(--gold);color:#1B1300;border:1px solid var(--gold)}
+.vchip.v-prov.v-miss{border-color:var(--mag);color:#FF9BE8}
+@media (min-width:1024px){
+  .is-prov .r-st{display:grid;justify-items:start;gap:4px}
+  .is-prov .r-st .vchip{justify-self:start}
+  .st-sub{display:block;font:800 9px/1 var(--f);letter-spacing:.1em;color:var(--ink3);white-space:nowrap}
+  .is-prov .r-ft{color:#fff}
+  .tag-live{padding:4px 5px}
+}
+/* chain legs in play: glow by provisional state, tally text stays record-based */
+.lk-lv.lv-win .face{filter:drop-shadow(0 0 3px rgba(255,201,60,.9)) drop-shadow(0 0 12px rgba(255,201,60,.7))}
+.lk-lv.lv-lose .face{filter:drop-shadow(0 0 3px rgba(255,43,214,.9)) drop-shadow(0 0 12px rgba(255,43,214,.7))}
+.lg-st.lv-win i{color:var(--gold)} .lg-st.lv-lose i{color:#FF8FE6}
+.yc-legs .lv-win .w{color:var(--gold)} .yc-legs .lv-lose .w{color:#FF8FE6}
