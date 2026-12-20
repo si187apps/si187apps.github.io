@@ -1,6 +1,6 @@
-import { TEAM } from './core.js?v=10';
+import { TEAM } from './core.js?v=11';
 import { AI_URL, isDifferential, actualFor, runningScore, phase, samePlayer, simonWeek,
-  IOS_URL, PLAY_URL, deviceStore, isCoachFile, probeGws, pickWeeks, captainSlots, lastWeek } from './coach-core.js?v=10';
+  IOS_URL, PLAY_URL, deviceStore, isCoachFile, probeGws, pickWeeks, captainSlots, lastWeek } from './coach-core.js?v=11';
 const $ = id => document.getElementById(id);
 const BASE = '/ballandchain/';
 const YT_VIDEOS = 'https://www.youtube.com/@BallandChain187/videos';
