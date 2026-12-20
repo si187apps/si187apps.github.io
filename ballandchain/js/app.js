@@ -1,5 +1,5 @@
-import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js?v=10';
-import { POLL_MS, matchLive, provisional, shouldPoll, legWord } from './live-core.js?v=10';
+import { PTS, outcome, effective, grade, isHedge, isConditional, outcomeLabel, scoreList, scoreOpts, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js?v=11';
+import { POLL_MS, matchLive, provisional, shouldPoll, legWord } from './live-core.js?v=11';
 const $ = id => document.getElementById(id);
 const Q = new URLSearchParams(location.search);
 const PAGE = document.body.dataset.page;
@@ -12,18 +12,14 @@ const tz = { timeZone:'Europe/London' };
 const hm = iso => new Date(iso).toLocaleTimeString('en-GB', { ...tz, hour:'2-digit', minute:'2-digit' });
 const wd = iso => new Date(iso).toLocaleDateString('en-GB', { ...tz, weekday:'short' }).toUpperCase();
 const dayLong = iso => new Date(iso).toLocaleDateString('en-GB', { ...tz, weekday:'long', day:'numeric', month:'long' });
-const pickShort = c => {
-  const e = effective(c);
-  if (e.call) return `${e.call.h}-${e.call.a}`;
-  return e.picks.map(p => ({ H: c.h + ' WIN', A: c.a + ' WIN', D: 'DRAW' })[p]).join(' / ');
+// Two-line pick: outcome we backed, then every score we stated. The score that matched full time gets the gold treatment.
+const pickHTML = (c, fin) => {
+  const sc = scoreList(c), r = fin || c.ft, ft = r ? `${r[0]}-${r[1]}` : null;
+  return `<span class="pk2"><b class="pk-o">${outcomeLabel(c)}</b>${sc.length ? `<span class="pk-s">${sc.map(x => `<i class="${x === ft ? 'hit' : ''}">${x}</i>`).join('<u>·</u>')}</span>` : ''}</span>`;
 };
-const pickTxt = c => {
-  const e = effective(c);
-  if (e.call) return `${e.call.h}-${e.call.a}`;
-  return e.picks.map(p => ({ H: TEAM[c.h][0].toUpperCase() + ' WIN', A: TEAM[c.a][0].toUpperCase() + ' WIN', D: 'DRAW' })[p]).join(' / ');
-};
+const pickPlain = c => outcomeLabel(c) + (scoreList(c).length ? ' ' + scoreList(c).join(' · ') : '');
 const disc = code => `<span class="disc" style="--tc:${TEAM[code][1]}" aria-hidden="true">${code}</span>`;
-const tagsHTML = c => (isHedge(c) ? '<span class="tag tag-hedge">HEDGE</span>' : '') + (isConditional(c) ? '<span class="tag tag-if">CONDITIONAL</span>' : '');
+const tagsHTML = c => (isConditional(c) ? '<span class="tag tag-if">CONDITIONAL</span>' : '');
 
 let D, W16, picks = [];
 // Live overlay (provisional, from the score feed). The official record never changes from the browser.
@@ -39,10 +35,9 @@ function legLabel(c, s) {
   const pv = s === 'cyan' ? provOf(c) : null;
   const line2 = s === 'cyan' ? `${wd(c.ko)} ${hm(c.ko)}` : `FT ${c.ft[0]}-${c.ft[1]}`;
   const word = { cyan:'TO PLAY', gold:'LANDED', snap:'SNAPPED', dark:'DARK' }[s];
-  // The chain bet is the result (WIN/DRAW); our predicted score sits underneath as context.
-  const o = c.picks && c.picks.length ? c.picks[0] : (c.call ? (c.call.h > c.call.a ? 'H' : c.call.h < c.call.a ? 'A' : 'D') : null);
-  const bet = o === 'H' ? `${c.h} WIN` : o === 'A' ? `${c.a} WIN` : 'DRAW';
-  const sc = c.call ? `<span class="lg-sc">our score ${c.call.h}-${c.call.a}</span>` : '';
+  // The chain bet is the result (WIN/DRAW); every score we stated sits underneath as context.
+  const bet = outcomeLabel(c), n = scoreList(c);
+  const sc = n.length ? `<span class="lg-sc">our score${n.length > 1 ? 's' : ''} ${n.join(' · ')}</span>` : '';
   return `<span class="lg-l"><span class="lg-fx"><b>${bet}</b></span>${sc}${pv ? `<span class="lg-st st-${s} lv-${pv.tone}"><i>${legWord(pv)}</i></span>` : `<span class="lg-st st-${s}"><i>${word}</i><span>${line2}</span></span>`}</span>`;
 }
 function chainHTML(legs, { labels = true, empty = '' } = {}) {
@@ -50,7 +45,7 @@ function chainHTML(legs, { labels = true, empty = '' } = {}) {
   const st = chainStates(legs), n = legs.length;
   const side = i => { const a = st[i], b = st[i + 1]; return (a === 'snap' || b === 'snap' || a === 'dark' || b === 'dark') ? 'dark' : (a === 'gold' && b === 'gold') ? 'gold' : 'cyan'; };
   const sides = legs.slice(0, -1).map((_, i) => `<img class="side" style="left:${(100 * (i + 1) / n).toFixed(3)}%" src="${BASE}img/side_${side(i)}.png" alt="">`).join('');
-  return `<div class="ch-row" style="--n:${n}" role="img" aria-label="${esc(legs.map((c, i) => `${TEAM[c.h][0]} ${pickTxt(c)} ${TEAM[c.a][0]}: ${(() => { const pv = st[i] === 'cyan' ? provOf(c) : null; return pv ? legWord(pv).toLowerCase().replace(' · ', ', ') : ({ cyan:'to play', gold:'landed', snap:'snapped', dark:'dark after the break' })[st[i]]; })()}`).join('; '))}">
+  return `<div class="ch-row" style="--n:${n}" role="img" aria-label="${esc(legs.map((c, i) => `${TEAM[c.h][0]} ${pickPlain(c)} ${TEAM[c.a][0]}: ${(() => { const pv = st[i] === 'cyan' ? provOf(c) : null; return pv ? legWord(pv).toLowerCase().replace(' · ', ', ') : ({ cyan:'to play', gold:'landed', snap:'snapped', dark:'dark after the break' })[st[i]]; })()}`).join('; '))}">
     ${legs.map((c, i) => { const pv = st[i] === 'cyan' ? provOf(c) : null; return `<div class="lk lk-${st[i]}${pv ? ' lk-lv lv-' + pv.tone : ''}"><img class="face" src="${BASE}img/link_${st[i]}.png" alt="">${labels ? legLabel(c, st[i]) : ''}</div>`; }).join('')}${sides}</div>`;
 }
 
@@ -84,7 +79,7 @@ function rowHTML(c) {
     ${left}${ours ? `<span class="r-ours" title="In our 3-link chain"><img src="${BASE}img/side_cyan.png" alt="In our chain"></span>` : ''}
     <span class="r-tm r-h">${disc(c.h)}<span class="nm">${TEAM[c.h][0]}</span></span>${sc('H', 0)}
     <span class="r-tm r-a">${disc(c.a)}<span class="nm">${TEAM[c.a][0]}</span></span>${sc('A', 1)}
-    <span class="r-pick"><span class="pk-k">${pv ? pv.word : g === 'open' ? 'OUR PICK' : VERD[g] + ' · ' + PTS[g]}</span><span class="pk${effective(c).call ? '' : ' pk-word'}">${pickShort(c)}</span>${tags ? `<span class="tags">${tags}</span>` : ''}</span>
+    <span class="r-pick"><span class="pk-k">${pv ? pv.word : g === 'open' ? 'OUR PICK' : VERD[g] + ' · ' + PTS[g]}</span>${pickHTML(c, pv && pv.final ? lv : null)}${tags ? `<span class="tags">${tags}</span>` : ''}</span>
     <span class="r-ft">${live ? `<span class="tag tag-live">LIVE</span>` : ''}${sh ? `<span class="r-fs">${sh[0]}-${sh[1]}</span>` : ''}</span>
     <span class="r-st">${pv ? `<span class="vchip ${pv.final ? 'v-' + pv.kind : 'v-lv v-lv-' + pv.tone}">${pv.word}</span>` : `<span class="vchip v-${g}">${g === 'open' ? (lock ? 'LIVE' : 'TO PLAY') : VERD[g] + ' · ' + PTS[g]}</span>`}</span>
     ${act}</li>`;
@@ -105,7 +100,7 @@ function renderYours() {
   $('yc-count').textContent = n ? s.txt : '0 LINKS';
   $('yc-count').className = 'yc-count k-' + (n ? s.kind : 'none');
   $('your-chain').innerHTML = chainHTML(legs, { labels:false, empty:`<img src="${BASE}img/link_dark.png" alt=""><span>Tap <b>+</b> on any game still to play. Each pick becomes a link.</span>` });
-  $('yc-legs').innerHTML = legs.map((c, i) => { const st = s.st[i], pv = st === 'cyan' ? provOf(c) : null; return `<li class="st-${st}${pv ? ' lv-' + pv.tone : ''}"><span class="n">${i + 1}</span><span class="t">${TEAM[c.h][0]} <b>${pickShort(c)}</b> ${TEAM[c.a][0]}</span><span class="w">${pv ? legWord(pv) : { cyan: wd(c.ko) + ' ' + hm(c.ko), gold:'LANDED', snap:'SNAPPED', dark:'DARK' }[st]}</span></li>`; }).join('');
+  $('yc-legs').innerHTML = legs.map((c, i) => { const st = s.st[i], pv = st === 'cyan' ? provOf(c) : null; return `<li class="st-${st}${pv ? ' lv-' + pv.tone : ''}"><span class="n">${i + 1}</span><span class="t">${TEAM[c.h][0]} <b>${pickPlain(c)}</b> ${TEAM[c.a][0]}</span><span class="w">${pv ? legWord(pv) : { cyan: wd(c.ko) + ' ' + hm(c.ko), gold:'LANDED', snap:'SNAPPED', dark:'DARK' }[st]}</span></li>`; }).join('');
   const dk = $('dock');
   dk.innerHTML = n
     ? `<span class="dk-l"><span class="label">YOUR CHAIN</span><b>${s.txt}</b></span><span class="dk-ch">${chainHTML(legs, { labels:false })}</span>`
@@ -220,7 +215,7 @@ function renderRecord() {
       const tags = tagsHTML(c);
       return `<li class="lg-row v-${g}"><span class="lr-d">${wd(c.ko)} ${hm(c.ko)}</span>
         <span class="lr-m">${disc(c.h)}<span class="lr-t">${TEAM[c.h][0]} <b>${c.ft ? c.ft[0] + '-' + c.ft[1] : 'v'}</b> ${TEAM[c.a][0]}</span>${disc(c.a)}</span>
-        <span class="lr-c"><span class="pk-k">WE SAID</span><span class="lr-said">${esc(c.said)}</span>${tags ? `<span class="tags">${tags}</span>` : ''}</span>
+        <span class="lr-c"><span class="pk-k">WE SAID</span>${pickHTML(c)}${tags ? `<span class="tags">${tags}</span>` : ''}</span>
         <span class="vchip v-${g}">${VERD[g]}${g !== 'open' ? ' · ' + PTS[g] : ''}</span>${note}</li>`; }).join('');
     return `<section class="lg-week"><h3 class="lg-h"><span class="lg-gw">GW${w.gw}</span><span class="lg-meta">Logged ${w.published}${w.video ? ` · <a href="https://youtu.be/${w.video}?utm_source=bcsite&utm_medium=record&utm_campaign=gw${w.gw}">video</a>` : ''}</span><span class="lg-sum">${x.right} right · ${x.exact} exact · ${x.miss} missed${x.graded < x.calls ? ` · ${x.calls - x.graded} to play` : ''}</span></h3><ol class="lg-rows">${rows}</ol></section>`;
   }).join('');

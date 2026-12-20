@@ -134,7 +134,7 @@ h1,h2,h3,p{margin:0}
 .day-h{display:flex;justify-content:space-between;align-items:center;padding:0 0 8px;font:700 var(--s2)/1 var(--f);color:var(--ink)}
 .day-h small{font:800 var(--s1)/1 var(--f);letter-spacing:.1em;color:var(--ink3)}
 .rows{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--r);background:var(--surf);overflow:hidden}
-.row{display:grid;grid-template-columns:40px minmax(0,1fr) 20px 76px 44px;grid-template-rows:28px 28px;column-gap:8px;align-items:center;padding:10px 12px}
+.row{display:grid;grid-template-columns:36px minmax(0,1fr) 18px 94px 44px;grid-template-rows:minmax(30px,auto) minmax(30px,auto);column-gap:6px;align-items:center;padding:10px 12px}
 .row + .row{border-top:1px solid var(--line)}
 .r-t{grid-column:1;grid-row:1;font:700 var(--s1)/1 var(--f);color:var(--ink2)}
 .row:not(:has(.r-ours)) .r-t{grid-row:1/3}
@@ -334,9 +334,9 @@ h1,h2,h3,p{margin:0}
 .c-real .c-k{color:var(--ink2)}
 /* 3: desktop fixtures as a broadcast table, one line per game */
 @media (min-width:1024px){
-  .row-hd{display:grid;grid-template-columns:52px 32px minmax(0,1fr) 84px minmax(0,1fr) 56px 124px 44px;column-gap:12px;padding:10px 16px;background:var(--surf2);border-bottom:1px solid var(--line2);font:800 10px/1 var(--f);letter-spacing:.12em;color:var(--ink3)}
+  .row-hd{display:grid;grid-template-columns:52px 32px minmax(0,1fr) 150px minmax(0,1fr) 56px 124px 44px;column-gap:12px;padding:10px 16px;background:var(--surf2);border-bottom:1px solid var(--line2);font:800 10px/1 var(--f);letter-spacing:.12em;color:var(--ink3)}
   .row-hd .hd-h{text-align:right}.row-hd .hd-c{text-align:center}
-  .row{grid-template-columns:52px 32px minmax(0,1fr) 84px minmax(0,1fr) 56px 124px 44px;grid-template-rows:44px;column-gap:12px;padding:6px 16px}
+  .row{grid-template-columns:52px 32px minmax(0,1fr) 150px minmax(0,1fr) 56px 124px 44px;grid-template-rows:minmax(44px,auto);column-gap:12px;padding:6px 16px}
   .row:nth-child(odd of .row){background:rgba(255,255,255,.018)}
   .row .r-t,.row:not(:has(.r-ours)) .r-t{grid-column:1;grid-row:1;font-size:var(--s2)}
   .r-ours{grid-column:2;grid-row:1}
@@ -361,7 +361,7 @@ h1,h2,h3,p{margin:0}
 }
 @media (min-width:1024px){
   .layout{grid-template-columns:minmax(0,1fr) 340px;gap:32px}
-  .row-hd,.row{grid-template-columns:48px minmax(0,1fr) 84px minmax(0,1fr) 56px 112px 44px}
+  .row-hd,.row{grid-template-columns:44px minmax(0,1fr) 136px minmax(0,1fr) 48px 108px 44px}
   .r-ours{display:none}
   .row:has(.r-ours){box-shadow:inset 3px 0 0 var(--cyan)}
   .r-h{grid-column:2}.r-pick{grid-column:3}.r-a{grid-column:4}.r-ft{grid-column:5}.r-st{grid-column:6}.r-act{grid-column:7}
@@ -624,3 +624,23 @@ h1,h2,h3,p{margin:0}
   .rec-hero .simon{height:300px}
   .coach-hero .simon{height:270px}
 }
+
+/* ---------- pick display: outcome line + every stated score ---------- */
+.pk2{display:grid;gap:5px;justify-items:center;padding:6px 8px;border-radius:4px;min-width:64px;background:rgba(255,255,255,.07);border:1px solid var(--line2);text-align:center}
+.pk-o{font:900 var(--s2)/1 var(--f);font-stretch:85%;letter-spacing:.04em;color:#fff;white-space:nowrap}
+.pk-s{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px 5px;font:700 var(--s1)/1 var(--f);color:var(--ink2)}
+.pk-s i{font-style:normal;padding:3px 4px;border-radius:3px}
+.pk-s u{text-decoration:none;color:var(--ink3)}
+.g-exact .pk-s i:not(.hit),.g-result .pk-s i,.g-miss .pk-s i{color:var(--ink3)}
+.pk-s i.hit,.pv-ft .pk-s i.hit{background:var(--gold);color:#1B1300;font-weight:900}
+.g-result .pk-o{color:var(--cyan)}
+.g-result .pk2{border-color:var(--cyan);background:rgba(25,240,255,.08)}
+.g-exact .pk2{border-color:var(--gold)}
+.g-miss .pk2{background:transparent}
+.g-miss .pk-o{color:var(--ink3);text-decoration:line-through;text-decoration-thickness:1.5px}
+.lg-row .pk2{justify-items:start;text-align:left}
+.lg-row .pk-s{justify-content:flex-start}
+@media (max-width:1023px){.pk2{min-width:0;padding:6px}.pk-o{font-size:var(--s1)}}
+.pk-s{flex-wrap:nowrap;white-space:nowrap}
+@media (max-width:1023px){.pk-s{gap:1px;font-size:11px}.pk-s i{padding:3px}.pk-s u{font-size:10px}.pk2{padding:6px 4px;width:100%;box-sizing:border-box}.pk-o{font-size:12px}}
+.lg-row .pk2{width:auto;justify-self:start;min-width:0;padding:6px 8px}

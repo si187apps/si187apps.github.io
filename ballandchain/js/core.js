@@ -67,3 +67,15 @@ export const TEAM = { ARS:['Arsenal','#EF0107'], AVL:['Villa','#95BFE5'], BOU:['
   CHE:['Chelsea','#034694'], COV:['Coventry','#59CBE8'], CRY:['Palace','#1B458F'], EVE:['Everton','#003399'], FUL:['Fulham','#FFFFFF'], HUL:['Hull','#F5A12D'],
   IPS:['Ipswich','#3A64A3'], LEE:['Leeds','#FFCD00'], LIV:['Liverpool','#C8102E'], MCI:['Man City','#6CABDD'], MUN:['Man Utd','#DA291C'], NEW:['Newcastle','#BBBBBB'],
   NFO:['Forest','#DD0000'], SUN:['Sunderland','#EB172B'], TOT:['Spurs','#EEEEEE'] };
+
+// ---- pick display: the outcome we backed (line 1) and every score we stated (line 2) ----
+const ORDER = { H: 0, D: 1, A: 2 };
+export function outcomeLabel(c) {
+  const o = outcomeOpts(c).sort((x, y) => ORDER[x] - ORDER[y]);
+  const one = k => (k === 'H' ? `${c.h} WIN` : k === 'A' ? `${c.a} WIN` : 'DRAW');
+  if (o.length === 1) return one(o[0]);
+  if (o.length === 2) return o[0] === 'H' && o[1] === 'A' ? `${c.h} OR ${c.a}` : `${o[0] === 'H' ? c.h : c.a} OR DRAW`;
+  return 'ANY RESULT';
+}
+export const scoreList = c => scoreOpts(c).map(s => `${s.h}-${s.a}`);
+export const scoreText = c => scoreList(c).join(' · ');

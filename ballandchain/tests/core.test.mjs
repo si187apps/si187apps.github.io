@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { grade, tally, chainStates, chainSummary, outcome, isHedge, isConditional, shareCode, idsFromCode } from "../js/core.js";
+import { grade, tally, chainStates, chainSummary, outcome, isHedge, isConditional, shareCode, idsFromCode, outcomeLabel, scoreList, scoreText } from "../js/core.js";
 
 const data = JSON.parse(readFileSync(new URL("../data/record.json", import.meta.url), "utf8"));
 const wk = n => data.weeks.find(w => w.gw === n);
@@ -103,4 +103,30 @@ test("share codes round trip", () => {
   const code = shareCode(legs);
   assert.deepEqual(idsFromCode(code, w16.calls).sort(), [...w16.chain].sort());
   assert.deepEqual(idsFromCode("nope-???", w16.calls), []);
+});
+
+test("pick display: single score win", () => {
+  const c = { h: "LIV", a: "TOT", call: S(2, 1), alts: [], picks: null };
+  assert.equal(outcomeLabel(c), "LIV WIN"); assert.deepEqual(scoreList(c), ["2-1"]);
+  assert.equal(outcomeLabel({ ...c, call: S(0, 1) }), "TOT WIN");
+});
+test("pick display: draw with two scores", () => {
+  const c = find(14, "NFO", "BHA");
+  assert.equal(outcomeLabel(c), "DRAW"); assert.equal(scoreText(c), "1-1 · 0-0");
+});
+test("pick display: double chance with three scores (Forest v Everton)", () => {
+  const c = find(16, "NFO", "EVE");
+  assert.equal(outcomeLabel(c), "NFO OR DRAW"); assert.equal(scoreText(c), "1-1 · 1-0 · 2-0");
+  assert.equal(outcomeLabel({ h: "FUL", a: "BRE", call: null, alts: [], picks: ["D", "A"] }), "BRE OR DRAW");
+  assert.equal(outcomeLabel({ h: "FUL", a: "BRE", call: S(1, 0), alts: [S(0, 1)], picks: null }), "FUL OR BRE");
+});
+test("pick display: outcome-only call has no scores", () => {
+  const c = find(16, "BOU", "COV");
+  assert.equal(outcomeLabel(c), "BOU WIN"); assert.deepEqual(scoreList(c), []); assert.equal(scoreText(c), "");
+});
+test("pick display: conditional shows the applied branch (Leeds v Fulham)", () => {
+  const c = find(16, "LEE", "FUL");
+  assert.equal(outcomeLabel(c), "LEE WIN"); assert.deepEqual(scoreList(c), []);
+  const un = { ...c, cond: { ...c.cond, happened: false } };
+  assert.equal(outcomeLabel(un), "DRAW");
 });
