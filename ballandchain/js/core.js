@@ -61,3 +61,9 @@ export const shareCode = legs => legs.map(c => c.h).join('-');
 // "MCI-ARS-BHA" back to call ids (home team codes are unique within a gameweek)
 export const idsFromCode = (code, calls) =>
   String(code || '').toUpperCase().split('-').map(h => calls.find(c => c.h === h)).filter(Boolean).map(c => c.id);
+
+// Premier League team codes: short name and kit colour (used for the team discs).
+export const TEAM = { ARS:['Arsenal','#EF0107'], AVL:['Villa','#95BFE5'], BOU:['Bournemouth','#DA291C'], BRE:['Brentford','#E30613'], BHA:['Brighton','#0057B8'],
+  CHE:['Chelsea','#034694'], COV:['Coventry','#59CBE8'], CRY:['Palace','#1B458F'], EVE:['Everton','#003399'], FUL:['Fulham','#FFFFFF'], HUL:['Hull','#F5A12D'],
+  IPS:['Ipswich','#3A64A3'], LEE:['Leeds','#FFCD00'], LIV:['Liverpool','#C8102E'], MCI:['Man City','#6CABDD'], MUN:['Man Utd','#DA291C'], NEW:['Newcastle','#BBBBBB'],
+  NFO:['Forest','#DD0000'], SUN:['Sunderland','#EB172B'], TOT:['Spurs','#EEEEEE'] };

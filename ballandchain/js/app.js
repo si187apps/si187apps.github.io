@@ -1,4 +1,4 @@
-import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode } from './core.js';
+import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js';
 const $ = id => document.getElementById(id);
 const Q = new URLSearchParams(location.search);
 const PAGE = document.body.dataset.page;
@@ -6,10 +6,6 @@ const KEY = 'bc-gw16-picks';
 const BASE = '/ballandchain/';
 const NOW = () => new Date();
 
-const TEAM = { ARS:['Arsenal','#EF0107'], AVL:['Villa','#95BFE5'], BOU:['Bournemouth','#DA291C'], BRE:['Brentford','#E30613'], BHA:['Brighton','#0057B8'],
-  CHE:['Chelsea','#034694'], COV:['Coventry','#59CBE8'], CRY:['Palace','#1B458F'], EVE:['Everton','#003399'], FUL:['Fulham','#FFFFFF'], HUL:['Hull','#F5A12D'],
-  IPS:['Ipswich','#3A64A3'], LEE:['Leeds','#FFCD00'], LIV:['Liverpool','#C8102E'], MCI:['Man City','#6CABDD'], MUN:['Man Utd','#DA291C'], NEW:['Newcastle','#BBBBBB'],
-  NFO:['Forest','#DD0000'], SUN:['Sunderland','#EB172B'], TOT:['Spurs','#EEEEEE'] };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
 const tz = { timeZone:'Europe/London' };
 const hm = iso => new Date(iso).toLocaleTimeString('en-GB', { ...tz, hour:'2-digit', minute:'2-digit' });
