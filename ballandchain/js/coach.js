@@ -1,6 +1,6 @@
-import { TEAM } from './core.js?v=9';
+import { TEAM } from './core.js?v=10';
 import { AI_URL, isDifferential, actualFor, runningScore, phase, samePlayer, simonWeek,
-  IOS_URL, PLAY_URL, deviceStore, isCoachFile, probeGws, pickWeeks, captainSlots, lastWeek } from './coach-core.js?v=9';
+  IOS_URL, PLAY_URL, deviceStore, isCoachFile, probeGws, pickWeeks, captainSlots, lastWeek } from './coach-core.js?v=10';
 const $ = id => document.getElementById(id);
 const BASE = '/ballandchain/';
 const YT_VIDEOS = 'https://www.youtube.com/@BallandChain187/videos';
@@ -59,7 +59,7 @@ function stateCard(msg, retry) {
     ${retry ? `<button type="button" class="btn btn-ghost st-retry" data-retry>TRY AGAIN</button>` : `<p class="pd-s">Picks come straight from FPL Coach AI.</p>`}</div></div>`;
 }
 // Simon not in yet: one quiet line, never an empty card.
-const simonLine = (what, gw) => `<img src="${BASE}img/simon_avatar.png" alt="" width="28" height="28"><span>Simon's ${what} with the GW${gw} preview video. <a data-ev="video_click" href="${YT_VIDEOS}" target="_blank" rel="noopener">Watch on @BallandChain187</a></span>`;
+const simonLine = (what, gw) => `<img src="${BASE}img/simon_avatar.webp" alt="" width="28" height="28"><span>Simon's ${what} with the GW${gw} preview video. <a data-ev="video_click" href="${YT_VIDEOS}" target="_blank" rel="noopener">Watch on @BallandChain187</a></span>`;
 const fromAi = (pick, ai) => ai && [...ai.captains, ...(ai.differentials || [])].find(p => samePlayer(p, pick));
 
 // ---- sections ----

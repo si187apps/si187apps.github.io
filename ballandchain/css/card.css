@@ -3,7 +3,7 @@
 .cd{position:relative;isolation:isolate;overflow:hidden;color:var(--ink)}
 .cd-og{width:1200px;height:630px;padding:48px 56px}
 .cd-story{width:1080px;height:1920px;padding:96px 72px}
-.cd-bg{position:absolute;inset:0;z-index:-3;background:url(../img/stadium_bg.jpeg) 60% 20%/cover no-repeat;opacity:.6}
+.cd-bg{position:absolute;inset:0;z-index:-3;background:url(../img/stadium_bg.jpg) 60% 20%/cover no-repeat;opacity:.6}
 .cd-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,15,.96) 0%,rgba(7,9,15,.82) 55%,rgba(7,9,15,.25) 100%),linear-gradient(180deg,transparent 60%,rgba(7,9,15,.9))}
 .cd-story .cd-bg::after{background:linear-gradient(90deg,rgba(7,9,15,.92) 0%,rgba(7,9,15,.6) 60%,rgba(7,9,15,.4) 100%),linear-gradient(180deg,transparent 20%,rgba(7,9,15,.95) 55%,rgba(7,9,15,.9) 100%)}
 .cd-simon{position:absolute;z-index:-2;pointer-events:none}

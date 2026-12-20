@@ -1,5 +1,5 @@
-import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js?v=9';
-import { POLL_MS, matchLive, provisional, shouldPoll, legWord } from './live-core.js?v=9';
+import { PTS, outcome, effective, grade, isHedge, isConditional, tally, chainStates, chainSummary, shareCode, idsFromCode, TEAM } from './core.js?v=10';
+import { POLL_MS, matchLive, provisional, shouldPoll, legWord } from './live-core.js?v=10';
 const $ = id => document.getElementById(id);
 const Q = new URLSearchParams(location.search);
 const PAGE = document.body.dataset.page;
@@ -235,7 +235,7 @@ function renderCard() {
   const head = who === 'us' ? (fmt === 'story' ? 'OUR 3-LINK<br>CHAIN' : 'OUR 3-LINK CHAIN') : (fmt === 'story' ? `MY ${legs.length}-LINK<br>CHAIN` : `MY ${legs.length}-LINK CHAIN`);
   const stats = `<div class="cd-stats"><div><b>${t.right}/${t.graded}</b><span>RIGHT RESULTS</span></div><div><b>${t.exact}</b><span>EXACT SCORES</span></div><div><b>${t.miss}</b><span>MISSED</span></div></div>`;
   $('card').innerHTML = `<div class="cd cd-${fmt}">
-    <div class="cd-bg"></div>${fmt === 'story' || fmt === 'og' ? `<img class="cd-simon" src="${BASE}img/simon_cut.png" alt="">` : ''}
+    <div class="cd-bg"></div>${fmt === 'story' || fmt === 'og' ? `<img class="cd-simon" src="${BASE}img/simon_cut.webp" alt="">` : ''}
     <div class="cd-top"><img class="cd-logo" src="${BASE}img/channel_logo.jpg" alt=""><span class="cd-brand">BALL AND CHAIN</span></div>
     <div class="cd-title"><span class="cd-gw">GW16</span><span class="cd-h">${head}</span></div>
     <div class="chain cd-chain">${chainHTML(legs)}</div>

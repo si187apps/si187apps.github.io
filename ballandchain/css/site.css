@@ -49,7 +49,7 @@ h1,h2,h3,p{margin:0}
 
 /* ---------- hero ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpeg) 60% 22%/cover no-repeat;opacity:.55}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpg) 60% 22%/cover no-repeat;opacity:.55}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
   linear-gradient(180deg,rgba(7,9,15,.55) 0%,rgba(7,9,15,.78) 45%,var(--bg) 100%),
   linear-gradient(90deg,rgba(7,9,15,.85) 0%,rgba(7,9,15,.35) 70%,rgba(7,9,15,.2) 100%)}
@@ -250,7 +250,7 @@ h1,h2,h3,p{margin:0}
 
 /* ---------- record page ---------- */
 .rec-hero{position:relative;isolation:isolate;padding:32px 0;border-bottom:1px solid var(--line)}
-.rec-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpeg) 50% 18%/cover no-repeat;opacity:.3}
+.rec-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpg) 50% 18%/cover no-repeat;opacity:.3}
 .rec-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,9,15,.6),var(--bg))}
 .title-rec span:first-child{color:#fff}
 .lede{margin:14px 0 24px;max-width:620px;font-size:var(--s3);line-height:1.45;color:var(--ink2)}
@@ -516,7 +516,7 @@ h1,h2,h3,p{margin:0}
 
 /* ---------- Record and Coach heroes use the GW16 hero exactly: stadium background, cut-out on desktop, avatar byline (20 Dec 2026) ---------- */
 .rec-hero.hero{padding:0}
-.rec-hero::before,.coach-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpeg) 60% 22%/cover no-repeat;opacity:.55}
+.rec-hero::before,.coach-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpg) 60% 22%/cover no-repeat;opacity:.55}
 .rec-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
   linear-gradient(180deg,rgba(7,9,15,.55) 0%,rgba(7,9,15,.78) 45%,var(--bg) 100%),
   linear-gradient(90deg,rgba(7,9,15,.85) 0%,rgba(7,9,15,.35) 70%,rgba(7,9,15,.2) 100%)}
@@ -612,3 +612,15 @@ h1,h2,h3,p{margin:0}
 @media (max-width:479px){.kk-l{display:none}.kk-s{display:inline}}
 @media (min-width:1024px){.rec-top.hero-in{min-height:460px}}
 @media (min-width:768px){.cap-grid.is-pair{align-items:start}}
+
+/* hero cut-out: one smaller fixed height on all 3 pages (20 Dec 2026) */
+@media (min-width:1024px){
+  .simon{width:auto;height:340px}
+  .simon img{height:100%;width:auto}
+  .hero-in{min-height:420px}
+}
+@media (min-width:1024px){
+  .rec-hero .hero-in,.coach-hero .hero-in{min-height:340px;padding-bottom:24px}
+  .rec-hero .simon{height:300px}
+  .coach-hero .simon{height:270px}
+}
