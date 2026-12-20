@@ -1,6 +1,6 @@
 {
- "_source": "Calls: our own GW14, GW15 and GW16 preview videos, re-read from the transcripts. Results: official Fantasy Premier League API (fantasy.premierleague.com/api/fixtures/), pulled 20 Dec 2026 15:48 UK. Conditional call resolved from FPL event live data.",
- "pulled": "2026-12-20T15:48:00Z",
+ "_source": "Calls: our own GW14, GW15 and GW16 preview videos, re-read from the transcripts. Results: official Fantasy Premier League API (fantasy.premierleague.com/api/fixtures/), pulled 20 Dec 2026 16:40 UK. Conditional call resolved from FPL event live data.",
+ "pulled": "2026-12-20T16:40:00Z",
  "weeks": [
   {
    "gw": 14,
@@ -484,7 +484,7 @@
      "h": "SUN",
      "a": "CRY",
      "ko": "2026-12-20T14:00:00Z",
-     "ft": null,
+     "ft": [2, 2],
      "said": "A draw, 1-1 or 0-0",
      "call": {
       "h": 1,
@@ -498,7 +498,7 @@
      "h": "BHA",
      "a": "IPS",
      "ko": "2026-12-20T14:00:00Z",
-     "ft": null,
+     "ft": [4, 0],
      "said": "Brighton win, 2-0",
      "call": {
       "h": 2,
