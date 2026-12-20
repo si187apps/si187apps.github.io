@@ -485,12 +485,12 @@
      "a": "CRY",
      "ko": "2026-12-20T14:00:00Z",
      "ft": null,
-     "said": "1-1 draw",
+     "said": "A draw, 1-1 or 0-0",
      "call": {
       "h": 1,
       "a": 1
      },
-     "alts": [],
+     "alts": [{"h": 0, "a": 0}],
      "picks": null
     },
     {
@@ -513,13 +513,13 @@
      "a": "EVE",
      "ko": "2026-12-20T14:00:00Z",
      "ft": null,
-     "said": "1-1 draw",
+     "said": "Forest or a draw, 1-1, 1-0 or 2-0",
      "call": {
       "h": 1,
       "a": 1
      },
-     "alts": [],
-     "picks": null
+     "alts": [{"h": 1, "a": 0}, {"h": 2, "a": 0}],
+     "picks": ["H", "D"]
     },
     {
      "id": "ars-mun",
