@@ -56,7 +56,8 @@ test("conditional call is graded on the branch that applied", () => {
 test("real data: the conditional call, hedges and re-graded games", () => {
   const lee = find(16, "LEE", "FUL");
   assert.equal(lee.cond.happened, true);
-  assert.match(lee.cond.evidence, /starts 1/);
+  assert.match(lee.cond.evidence, /^Calvert-Lewin started, played 90 minutes and scored 2 \(official FPL data\)\.$/);
+  assert.doesNotMatch(lee.cond.evidence, /element|fixture \d/);
   assert.equal(grade(lee), "result");
   assert.equal(grade(find(15, "FUL", "BRE")), "result");   // draw or a Brentford win, Brentford won 2-0
   assert.equal(grade(find(15, "CRY", "MUN")), "exact");    // 1-1 or 2-1 Palace, 2-1

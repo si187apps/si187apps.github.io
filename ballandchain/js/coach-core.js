@@ -64,3 +64,62 @@ export function phase(ai, now = new Date()) {
   if (ai.results_added || [...(ai.captains || [])].some(p => num(p.actual) != null)) return 'graded';
   return new Date(ai.deadline_utc) <= now ? 'locked' : 'open';
 }
+
+// ---- store links: the tracked pair used across the Ball and Chain pages ----
+export const IOS_URL = 'https://apps.apple.com/app/apple-store/id6770571590?pt=113544812&ct=bcsite&mt=8';
+export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic';
+
+// 'ios' for iPhone, iPad (iPadOS reports as a touch Mac) and iPod, 'android' for Android, otherwise 'desktop'.
+export function deviceStore(ua = '', platform = '', touchPoints = 0) {
+  if (/iPhone|iPad|iPod/.test(ua) || (platform === 'MacIntel' && touchPoints > 1)) return 'ios';
+  if (/Android/i.test(ua)) return 'android';
+  return 'desktop';
+}
+
+// ---- which Coach files to show ----
+// A missing gameweek file comes back as the app's HTML page, so only a parsed object with captains counts.
+export const isCoachFile = d => !!d && typeof d === 'object' && Number.isInteger(d.gw) && Array.isArray(d.captains) && d.captains.length > 0;
+
+// Gameweeks to try, newest first, around the one in coach.json.
+export const probeGws = base => [base + 2, base + 1, base, base - 1].filter(n => n >= 1 && n <= 38);
+
+// next = the newest gameweek the Coach has published; prev = the one before it (for "last week").
+export function pickWeeks(files) {
+  const ok = (files || []).filter(isCoachFile).sort((a, b) => b.gw - a.gw);
+  const next = ok[0] || null;
+  return { next, prev: next ? ok.find(d => d.gw === next.gw - 1) || null : null };
+}
+
+// Captain slots: the Coach always; Simon only when he has named one. pair = show them side by side.
+export function captainSlots(cfg, ai) {
+  const sw = simonWeek(cfg, ai ? ai.gw : null);
+  const simon = sw && sw.captain ? sw.captain : null;
+  const coach = aiCaptain(ai);
+  return { simon, coach, pair: !!(simon && coach) };
+}
+
+// "Last week, how the Coach did": the Coach's captain v the most-owned captain, and its differentials.
+// Before results are added it carries the predicted figures (graded: false).
+export function lastWeek(prev) {
+  if (!isCoachFile(prev)) return null;
+  const graded = phase(prev) === 'graded';
+  const coach = aiCaptain(prev);
+  const fav = prev.crowd_favourite || null, cc = prev.crowd_captain || null;
+  const name = (cc && cc.name) || (fav && fav.name) || null;
+  const inFile = name ? [...prev.captains, ...(prev.differentials || [])].find(p => samePlayer(p, { name })) : null;
+  const crowd = name ? {
+    name, team: inFile ? inFile.team : null,
+    ownership: fav && samePlayer(fav, { name }) ? fav.ownership : inFile ? inFile.ownership : null,
+    predicted: fav && samePlayer(fav, { name }) && num(fav.predicted) != null ? fav.predicted : inFile ? inFile.predicted : null,
+    actual: cc && num(cc.actual) != null ? cc.actual : inFile && num(inFile.actual) != null ? inFile.actual : null
+  } : null;
+  const same = !!(crowd && samePlayer(coach, crowd));
+  let verdict = null, margin = null;
+  if (graded && crowd && num(coach.actual) != null && num(crowd.actual) != null) {
+    margin = coach.actual - crowd.actual;
+    verdict = margin > 0 ? 'ahead' : margin < 0 ? 'behind' : 'level';
+  }
+  const difs = (prev.differentials || []).filter(isDifferential).slice(0, 3);
+  const difTotal = graded && difs.length && difs.every(p => num(p.actual) != null) ? difs.reduce((t, p) => t + p.actual, 0) : null;
+  return { gw: prev.gw, graded, coach, crowd, same, verdict, margin, difs, difTotal };
+}

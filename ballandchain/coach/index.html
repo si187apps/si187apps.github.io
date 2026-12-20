@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>View from the Coach | Simon v FPL Coach AI | Ball and Chain</title>
-<meta name="description" content="Simon's FPL captain, differentials and players to score well, side by side with FPL Coach AI every gameweek. Graded on real FPL points. Nothing edited.">
+<meta name="description" content="FPL Coach AI's captain and differentials for the next gameweek, how its picks did last week, and Simon's own picks against it. Graded on real FPL points.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://si187apps.com/ballandchain/coach/">
 <link rel="icon" href="/ballandchain/img/channel_logo.jpg">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="si187 Apps">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="View from the Coach · Simon v FPL Coach AI">
-<meta property="og:description" content="Captain, differentials and players to score well. Side by side, graded on real FPL points.">
+<meta property="og:description" content="The Coach's captain and differentials for the next gameweek, graded on real FPL points.">
 <meta property="og:image" content="https://si187apps.com/ballandchain/share/og-gw16.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@si187apps">
 <meta name="twitter:image" content="https://si187apps.com/ballandchain/share/og-gw16.png">
 <link rel="preload" href="/ballandchain/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/ballandchain/css/site.css">
+<link rel="stylesheet" href="/ballandchain/css/site.css?v=8">
 <link rel="stylesheet" href="/assets/css/cookie-banner.css?v=2">
 </head>
 <body data-page="coach">
@@ -39,17 +39,16 @@
 <section class="hero coach-hero" aria-labelledby="h1">
   <div class="wrap hero-in co-in">
     <div class="co-copy">
-      <p class="kicker"><span class="live-dot" aria-hidden="true"></span><span id="kicker">GAMEWEEK 16</span></p>
+      <p class="kicker"><span class="live-dot" aria-hidden="true"></span><span id="kicker">THE NEXT GAMEWEEK</span></p>
       <h1 id="h1" class="title"><span>VIEW FROM</span><span>THE COACH</span></h1>
-      <p class="lede co-lede">Simon's picks against FPL Coach AI, every gameweek. Side by side before the deadline, graded on real FPL points after it. Nothing edited.</p>
-      <p class="byline"><img src="/ballandchain/img/simon_avatar_coach.webp" alt="" width="28" height="28"><span>Simon picks his own. FPL Coach AI picks from its model.</span></p>
-      <p class="co-credit"><img src="/ballandchain/img/fpl.png" alt="" width="28" height="28"><span>Powered by <a class="app-link" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener">FPL Coach AI</a></span></p>
+      <p class="lede co-lede">The Coach is the AI inside our free FPL app. Here is who it backs for <span id="lede-gw">the next gameweek</span>, and how it did last week.</p>
+      <p class="byline"><img src="/ballandchain/img/simon_avatar_coach.webp" alt="" width="28" height="28"><span>Simon takes on the Coach every gameweek on <a data-ev="video_click" href="https://www.youtube.com/@BallandChain187/videos">@BallandChain187</a>.</span></p>
     </div>
     <figure class="simon" aria-hidden="true"><img src="/ballandchain/img/simon_cut_coach.webp" alt="" width="690" height="980"></figure>
   </div>
 </section>
 
-<section class="record-strip vs-strip" aria-labelledby="vs-h">
+<section class="record-strip vs-strip" aria-labelledby="vs-h" id="vs-strip" hidden>
   <div class="wrap">
     <div class="rs-head">
       <h2 id="vs-h" class="label">SIMON v THE COACH <span class="muted">CAPTAIN HEAD TO HEAD</span></h2>
@@ -61,47 +60,32 @@
 
 <main class="wrap co-main" id="picks" tabindex="-1">
   <section class="co-sec" aria-labelledby="cap-h">
-    <div class="sec-head">
-      <h2 id="cap-h" class="h-sec">CAPTAIN</h2>
-      <a class="more app-link" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener">Captain picks in FPL Coach AI<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-    <div class="vs-grid">
-      <div class="vs-col" id="cap-simon"></div>
-      <span class="vs-v" aria-hidden="true">V</span>
-      <div class="vs-col" id="cap-ai"></div>
-    </div>
+    <div class="sec-head"><h2 id="cap-h" class="h-sec">CAPTAIN <span class="muted sm" id="cap-gw"></span></h2></div>
+    <div class="cap-grid" id="cap"></div>
+    <a class="more co-cta" id="cap-cta" data-ev="app_click" href="#app">Get the Coach's captain pick for your own squad<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <p class="pd-line" id="cap-simon"></p>
   </section>
 
   <section class="co-sec" aria-labelledby="dif-h">
-    <div class="sec-head">
-      <h2 id="dif-h" class="h-sec">DIFFERENTIALS <span class="muted sm">OWNED BY UNDER 10%</span></h2>
-      <a class="more app-link" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener">Differentials in FPL Coach AI<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-    <div class="vs-grid">
-      <div class="vs-col" id="dif-simon"></div>
-      <span class="vs-v" aria-hidden="true">V</span>
-      <div class="vs-col" id="dif-ai"></div>
-    </div>
+    <div class="sec-head"><h2 id="dif-h" class="h-sec">DIFFERENTIALS <span class="muted sm">OWNED BY UNDER 10%</span></h2></div>
+    <div class="dif-grid" id="dif"></div>
+    <div id="dif-simon"></div>
   </section>
 
-  <section class="co-sec" aria-labelledby="top-h">
-    <div class="sec-head">
-      <h2 id="top-h" class="h-sec">PLAYERS TO SCORE WELL</h2>
-      <a class="more app-link" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener">Full list in FPL Coach AI<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-    <div id="top5"></div>
-    <div id="top-simon"></div>
+  <section class="co-sec" aria-labelledby="lw-h" id="lw-sec">
+    <div class="sec-head"><h2 id="lw-h" class="h-sec">LAST WEEK, HOW THE COACH DID <span class="muted sm" id="lw-gw"></span></h2></div>
+    <div id="lw"></div>
   </section>
 
-  <section class="app-card" aria-labelledby="app-h">
+  <section class="app-card" id="app" aria-labelledby="app-h" tabindex="-1">
     <img class="app-ic" src="/ballandchain/img/fpl.png" alt="" width="72" height="72">
     <div class="app-txt">
       <h2 id="app-h" class="h-sec">FPL COACH AI</h2>
       <p>Every Coach pick on this page comes from our free FPL app. Open it for captain picks, differentials and the reasons behind them, for your own squad.</p>
     </div>
     <div class="app-btns">
-      <a class="btn btn-primary" data-ev="app_click" data-app="fpl_ios" href="https://apps.apple.com/app/apple-store/id6770571590?pt=113544812&amp;ct=bcsite&amp;mt=8" target="_blank" rel="noopener"><span>APP STORE</span></a>
-      <a class="btn btn-ghost" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener"><span>GOOGLE PLAY</span></a>
+      <a class="btn btn-primary" data-store="ios" data-ev="app_click" data-app="fpl_ios" href="https://apps.apple.com/app/apple-store/id6770571590?pt=113544812&amp;ct=bcsite&amp;mt=8" target="_blank" rel="noopener"><span>APP STORE</span></a>
+      <a class="btn btn-ghost" data-store="android" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener"><span>GOOGLE PLAY</span></a>
     </div>
   </section>
   <p class="fine co-fine" id="co-fine">Premier League players only. Predicted points and ownership come from FPL Coach AI and the official Fantasy Premier League data.</p>
@@ -110,11 +94,10 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <a class="foot-brand" data-ev="video_click" href="https://www.youtube.com/@BallandChain187"><img src="/ballandchain/img/channel_logo.jpg" alt="" width="56" height="56"><span><b>@BallandChain187</b><small>New calls every gameweek on YouTube</small></span></a>
-    <a class="foot-app" data-ev="app_click" data-app="fpl_android" href="https://play.google.com/store/apps/details?id=com.si187apps.fplcoachai&amp;referrer=utm_source%3Dbcsite%26utm_medium%3Dsocial%26utm_campaign%3Dorganic" target="_blank" rel="noopener"><img src="/ballandchain/img/fpl.png" alt="" width="40" height="40"><span><b>FPL Coach AI</b><small>Our free FPL app</small></span></a>
     <p class="fine">Free to play, for fun. 18+. © 2026 SI187 Enterprises Ltd · <a href="https://si187apps.com">si187apps.com</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="#" onclick="window.si187CookiePrefs &amp;&amp; window.si187CookiePrefs(); return false;">Cookie preferences</a></p>
   </div>
 </footer>
-<script type="module" src="/ballandchain/js/coach.js"></script>
+<script type="module" src="/ballandchain/js/coach.js?v=8"></script>
 <script src="/assets/js/cookie-banner.js"></script>
 </body>
 </html>

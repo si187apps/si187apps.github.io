@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { matchLive, provisional, shouldPoll } from "../js/live-core.js";
+import { matchLive, provisional, shouldPoll, legWord } from "../js/live-core.js";
 
 const call = (o = {}) => ({ id: "x", h: "BHA", a: "IPS", ko: "2026-12-20T14:00:00Z", ft: null, call: { h: 2, a: 0 }, alts: [], picks: null, ...o });
 const feed = games => ({ gw: 16, games });
@@ -21,9 +21,9 @@ test("matchLive does not match swapped home and away", () => {
 });
 
 test("provisional uses grade(): exact, result, miss", () => {
-  assert.deepEqual(provisional(call(), [2, 0]), { kind: "exact", word: "ON EXACT", tone: "win" });
-  assert.deepEqual(provisional(call(), [1, 0]), { kind: "result", word: "WINNING", tone: "win" });
-  assert.deepEqual(provisional(call(), [0, 1]), { kind: "miss", word: "LOSING", tone: "lose" });
+  assert.deepEqual(provisional(call(), [2, 0]), { kind: "exact", word: "WINNING", tone: "win", final: false, score: [2, 0] });
+  assert.deepEqual(provisional(call(), [1, 0]), { kind: "result", word: "WINNING", tone: "win", final: false, score: [1, 0] });
+  assert.deepEqual(provisional(call(), [0, 1]), { kind: "miss", word: "LOSING", tone: "lose", final: false, score: [0, 1] });
   assert.equal(provisional(call(), [0, 0]).word, "LOSING");
 });
 test("provisional final words, hedge and result-only picks, input not mutated", () => {
@@ -33,7 +33,8 @@ test("provisional final words, hedge and result-only picks, input not mutated", 
   assert.equal(provisional(c, [0, 3], true).word, "MISS");
   assert.equal(c.ft, null);
   const hedge = call({ call: { h: 1, a: 2 }, alts: [{ h: 1, a: 3 }] });
-  assert.equal(provisional(hedge, [1, 3]).word, "ON EXACT");
+  assert.equal(provisional(hedge, [1, 3]).word, "WINNING");   // matches a hedge alternate: still just WINNING while live
+  assert.equal(provisional(hedge, [1, 3], true).word, "EXACT"); // the celebration waits for full time
   assert.equal(provisional(hedge, [0, 1]).word, "WINNING");
   const pick = call({ call: null, picks: ["H"] });
   assert.equal(provisional(pick, [1, 0]).word, "WINNING");
@@ -59,4 +60,20 @@ test("shouldPoll: keeps polling while any other call is live", () => {
   const f = feed([g("BHA", "IPS", 1, 0, true, true)]);
   assert.equal(shouldPoll(calls, T("2026-12-20T16:20:00Z"), f), true);
   assert.equal(shouldPoll(calls, T("2026-12-20T16:00:00Z"), f), false);
+});
+
+test("live words: only WINNING or LOSING while live, never ON EXACT", () => {
+  const nfo = call({ h: "NFO", a: "EVE", call: { h: 1, a: 1 }, alts: [{ h: 1, a: 0 }, { h: 2, a: 0 }], picks: ["H", "D"] });
+  for (const sc of [[0, 0], [1, 0], [1, 1], [2, 0], [3, 2], [0, 1], [1, 2]]) {
+    const w = provisional(nfo, sc).word;
+    assert.ok(w === "WINNING" || w === "LOSING", `${sc} gave ${w}`);
+  }
+  assert.equal(provisional(nfo, [1, 0]).word, "WINNING");
+  assert.equal(provisional(nfo, [0, 1]).word, "LOSING");
+});
+test("legWord: chain leg labels", () => {
+  assert.equal(legWord(provisional(call(), [1, 0])), "WINNING · LIVE 1-0");
+  assert.equal(legWord(provisional(call(), [0, 2])), "LOSING · LIVE 0-2");
+  assert.equal(legWord(provisional(call(), [2, 0], true)), "LANDED · FT 2-0");
+  assert.equal(legWord(provisional(call(), [0, 2], true)), "SNAPPED · FT 0-2");
 });

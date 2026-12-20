@@ -1,6 +1,6 @@
 {
- "_note": "Simon's picks per gameweek, by player name and team code, exactly as he says them in the preview video. Never fill these in for him. currentGw picks which Coach file the page shows. firstGw is the first gameweek Simon takes part.",
- "currentGw": 16,
+ "_note": "Simon's picks per gameweek, by player name and team code, exactly as he says them in the preview video. Never fill these in for him. currentGw is where the page starts looking for Coach files: it shows the newest one published around it. firstGw is the first gameweek Simon takes part.",
+ "currentGw": 17,
  "firstGw": 17,
  "weeks": []
 }

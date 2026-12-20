@@ -21,13 +21,22 @@ export function matchLive(calls, feed) {
 }
 
 // Provisional grade: the existing grade() applied to a copy with ft set to the live score.
-// kind: exact | result | miss. word is the label shown next to it.
+// kind: exact | result | miss. word is the ONE word shown for it.
+// While the game is live there are only 2 words: WINNING or LOSING. A live score that matches our
+// call or a hedge alternate is still just WINNING: the exact-score celebration waits for full time.
 export function provisional(call, score, final = false) {
   const kind = grade({ ...call, ft: score });
   const word = final
     ? { exact: 'EXACT', result: 'RESULT', miss: 'MISS' }[kind]
-    : { exact: 'ON EXACT', result: 'WINNING', miss: 'LOSING' }[kind];
-  return { kind, word, tone: kind === 'miss' ? 'lose' : 'win' };
+    : kind === 'miss' ? 'LOSING' : 'WINNING';
+  return { kind, word, tone: kind === 'miss' ? 'lose' : 'win', final: !!final, score: [...score] };
+}
+
+// Short label for a chain leg in play: "WINNING · LIVE 1-0", or after the feed's full time "LANDED · FT 2-0".
+export function legWord(pv) {
+  const sc = `${pv.score[0]}-${pv.score[1]}`;
+  if (pv.final) return `${pv.kind === 'miss' ? 'SNAPPED' : 'LANDED'} · FT ${sc}`;
+  return `${pv.word} · LIVE ${sc}`;
 }
 
 // Poll only while a call without an official ft is live or kicks off within 15 minutes,

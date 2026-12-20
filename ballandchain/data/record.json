@@ -1,6 +1,6 @@
 {
- "_source": "Calls: our own GW14, GW15 and GW16 preview videos, re-read from the transcripts. Results: official Fantasy Premier League API (fantasy.premierleague.com/api/fixtures/), pulled 20 Dec 2026 12:17 UK. Conditional call resolved from FPL event live data.",
- "pulled": "2026-12-20T12:17:00Z",
+ "_source": "Calls: our own GW14, GW15 and GW16 preview videos, re-read from the transcripts. Results: official Fantasy Premier League API (fantasy.premierleague.com/api/fixtures/), pulled 20 Dec 2026 15:48 UK. Conditional call resolved from FPL event live data.",
+ "pulled": "2026-12-20T15:48:00Z",
  "weeks": [
   {
    "gw": 14,
@@ -454,7 +454,7 @@
        ],
        "said": "Leeds win"
       },
-      "evidence": "FPL live data, fixture 156: Calvert-Lewin (element 346) starts 1, minutes 90, scored 2. Condition met, so the Leeds win branch applies."
+      "evidence": "Calvert-Lewin started, played 90 minutes and scored 2 (official FPL data)."
      }
     },
     {
