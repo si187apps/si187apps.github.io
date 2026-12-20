@@ -644,3 +644,11 @@ h1,h2,h3,p{margin:0}
 .pk-s{flex-wrap:nowrap;white-space:nowrap}
 @media (max-width:1023px){.pk-s{gap:1px;font-size:11px}.pk-s i{padding:3px}.pk-s u{font-size:10px}.pk2{padding:6px 4px;width:100%;box-sizing:border-box}.pk-o{font-size:12px}}
 .lg-row .pk2{width:auto;justify-self:start;min-width:0;padding:6px 8px}
+/* mobile: keep team names whole; scores wrap under the outcome instead of widening the column */
+@media (max-width:1023px){
+  .row{grid-template-columns:34px minmax(0,1fr) 16px 78px 44px;column-gap:6px;padding:10px 10px}
+  .pk-s{flex-wrap:wrap;white-space:normal;row-gap:3px}
+  .pk-o{font-size:11px}
+}
+@media (max-width:379px){.r-tm .nm{font-size:13px;letter-spacing:-.01em}.row{column-gap:4px;padding:10px 8px}}
+@media (max-width:1023px){.row .pk-s u{display:none}.row .pk-s{column-gap:6px}}
