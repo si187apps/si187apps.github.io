@@ -36,7 +36,11 @@ const byId = ids => ids.map(id => W16.calls.find(c => c.id === id)).filter(Boole
 function legLabel(c, s) {
   const line2 = s === 'cyan' ? `${wd(c.ko)} ${hm(c.ko)}` : `FT ${c.ft[0]}-${c.ft[1]}`;
   const word = { cyan:'TO PLAY', gold:'LANDED', snap:'SNAPPED', dark:'DARK' }[s];
-  return `<span class="lg-l"><span class="lg-fx">${c.h} <b>${pickShort(c)}</b> ${c.a}</span><span class="lg-st st-${s}"><i>${word}</i><span>${line2}</span></span></span>`;
+  // The chain bet is the result (WIN/DRAW); our predicted score sits underneath as context.
+  const o = c.picks && c.picks.length ? c.picks[0] : (c.call ? (c.call.h > c.call.a ? 'H' : c.call.h < c.call.a ? 'A' : 'D') : null);
+  const bet = o === 'H' ? `${c.h} WIN` : o === 'A' ? `${c.a} WIN` : 'DRAW';
+  const sc = c.call ? `<span class="lg-sc">our score ${c.call.h}-${c.call.a}</span>` : '';
+  return `<span class="lg-l"><span class="lg-fx"><b>${bet}</b></span>${sc}<span class="lg-st st-${s}"><i>${word}</i><span>${line2}</span></span></span>`;
 }
 function chainHTML(legs, { labels = true, empty = '' } = {}) {
   if (!legs.length) return `<div class="chain-empty">${empty}</div>`;
