@@ -104,7 +104,7 @@ function renderYours() {
   const all = openOurs.every(id => picks.includes(id));
   $('add-ours').hidden = openOurs.length === 0;
   $('add-ours').classList.toggle('done', all && openOurs.length > 0);
-  $('add-ours-t').textContent = all && openOurs.length ? 'ADDED TO YOUR CHAIN' : openOurs.length < W16.chain.length ? `COPY OUR ${openOurs.length} LINKS` : 'ADD OUR CHAIN';
+  $('add-ours-t').textContent = all && openOurs.length ? 'ADDED TO YOUR CHAIN' : openOurs.length < W16.chain.length ? `COPY OUR ${openOurs.length} ${openOurs.length === 1 ? 'LINK' : 'LINKS'}` : 'ADD OUR CHAIN';
   try { localStorage.setItem(KEY, JSON.stringify(picks)); } catch {}
 }
 function renderHero() {
