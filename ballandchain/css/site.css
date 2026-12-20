@@ -513,3 +513,13 @@ h1,h2,h3,p{margin:0}
     -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 90%,transparent),linear-gradient(180deg,transparent 0,#000 5%,#000 78%,transparent);
     mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 90%,transparent),linear-gradient(180deg,transparent 0,#000 5%,#000 78%,transparent)}
 }
+
+/* ---------- Record and Coach heroes use the GW16 hero exactly: stadium background, cut-out on desktop, avatar byline (20 Dec 2026) ---------- */
+.rec-hero.hero{padding:0}
+.rec-hero::before,.coach-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/stadium_bg.jpeg) 60% 22%/cover no-repeat;opacity:.55}
+.rec-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(7,9,15,.55) 0%,rgba(7,9,15,.78) 45%,var(--bg) 100%),
+  linear-gradient(90deg,rgba(7,9,15,.85) 0%,rgba(7,9,15,.35) 70%,rgba(7,9,15,.2) 100%)}
+.co-copy,.rec-copy{margin:0;padding:0}
+.rec-hero .tally{margin-top:0}
+.rec-hero .bench-card{margin-bottom:32px}
