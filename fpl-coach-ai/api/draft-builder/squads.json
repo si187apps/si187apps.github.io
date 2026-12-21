@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T06:20:43.238Z",
-  "poolSize": 471,
+  "generatedAt": "2026-12-21T07:18:24.169Z",
+  "poolSize": 474,
   "scoredPool": [
     {
       "fplId": 1,
@@ -24,87 +24,92 @@
     },
     {
       "fplId": 5,
-      "composite": 0.7965785752259437,
+      "composite": 0.7963770074767836,
       "position": "DEF"
     },
     {
       "fplId": 6,
-      "composite": 0.7287469962785754,
+      "composite": 0.7325767835126179,
       "position": "DEF"
     },
     {
       "fplId": 7,
-      "composite": 0.3649004375741219,
+      "composite": 0.3632221158958002,
       "position": "MID"
     },
     {
       "fplId": 8,
-      "composite": 0.7957774056353004,
+      "composite": 0.7957270136980105,
       "position": "DEF"
     },
     {
       "fplId": 9,
-      "composite": 0.6649353003721425,
+      "composite": 0.6682611682332849,
       "position": "DEF"
     },
     {
       "fplId": 10,
-      "composite": 0.6250972886762362,
+      "composite": 0.6288262920356986,
       "position": "DEF"
     },
     {
       "fplId": 11,
-      "composite": 0.48396161616161626,
+      "composite": 0.4861284694650877,
       "position": "DEF"
     },
     {
       "fplId": 13,
-      "composite": 0.7590402036559931,
+      "composite": 0.7600891547049442,
       "position": "MID"
     },
     {
       "fplId": 14,
-      "composite": 0.7454061055903162,
+      "composite": 0.7462977139819246,
       "position": "MID"
     },
     {
       "fplId": 15,
-      "composite": 0.6627040812988182,
+      "composite": 0.660973312068049,
       "position": "MID"
     },
     {
       "fplId": 16,
-      "composite": 0.7045625608309819,
+      "composite": 0.7055590643274855,
       "position": "MID"
     },
     {
       "fplId": 17,
-      "composite": 0.7119021919600867,
+      "composite": 0.7122693248272196,
+      "position": "MID"
+    },
+    {
+      "fplId": 19,
+      "composite": 0.5637429027113239,
       "position": "MID"
     },
     {
       "fplId": 20,
-      "composite": 0.316356487956488,
+      "composite": 0.318349494949495,
       "position": "MID"
     },
     {
       "fplId": 25,
-      "composite": 0.7388534290271133,
+      "composite": 0.7325925594618958,
       "position": "FWD"
     },
     {
       "fplId": 26,
-      "composite": 0.4419452418926104,
+      "composite": 0.4380321984143495,
       "position": "FWD"
     },
     {
       "fplId": 31,
-      "composite": 0.4339598617756514,
+      "composite": 0.4297773309805786,
       "position": "DEF"
     },
     {
       "fplId": 452,
-      "composite": 0.770605475810739,
+      "composite": 0.7712872939925572,
       "position": "MID"
     },
     {
@@ -119,47 +124,47 @@
     },
     {
       "fplId": 32,
-      "composite": 0.5184863902179693,
+      "composite": 0.5157148336670174,
       "position": "DEF"
     },
     {
       "fplId": 33,
-      "composite": 0.43562030834662424,
+      "composite": 0.4325967921092222,
       "position": "DEF"
     },
     {
       "fplId": 34,
-      "composite": 0.47210978203083476,
+      "composite": 0.4692374416053029,
       "position": "DEF"
     },
     {
       "fplId": 35,
-      "composite": 0.2992481985850408,
+      "composite": 0.3052272195640618,
       "position": "MID"
     },
     {
       "fplId": 36,
-      "composite": 0.3706226475279108,
+      "composite": 0.361955234314025,
       "position": "DEF"
     },
     {
       "fplId": 41,
-      "composite": 0.6708235022287654,
+      "composite": 0.6720822434875068,
       "position": "MID"
     },
     {
       "fplId": 45,
-      "composite": 0.5711310145994357,
+      "composite": 0.5706065390749603,
       "position": "MID"
     },
     {
       "fplId": 46,
-      "composite": 0.6314498180182392,
+      "composite": 0.6320267410951622,
       "position": "MID"
     },
     {
       "fplId": 47,
-      "composite": 0.44447284995706055,
+      "composite": 0.44541690590111654,
       "position": "MID"
     },
     {
@@ -184,17 +189,17 @@
     },
     {
       "fplId": 54,
-      "composite": 0.3737561158140107,
+      "composite": 0.3764309409888358,
       "position": "MID"
     },
     {
       "fplId": 56,
-      "composite": 0.2907729399255716,
+      "composite": 0.3001642442733977,
       "position": "FWD"
     },
     {
       "fplId": 166,
-      "composite": 0.47304545454545466,
+      "composite": 0.4605237154150199,
       "position": "FWD"
     },
     {
@@ -219,12 +224,12 @@
     },
     {
       "fplId": 611,
-      "composite": 0.35777060074428507,
+      "composite": 0.3534872860746322,
       "position": "DEF"
     },
     {
       "fplId": 630,
-      "composite": 0.18125598086124411,
+      "composite": 0.17661992263056103,
       "position": "DEF"
     },
     {
@@ -254,27 +259,27 @@
     },
     {
       "fplId": 60,
-      "composite": 0.5472885167464115,
+      "composite": 0.5510679120431641,
       "position": "DEF"
     },
     {
       "fplId": 61,
-      "composite": 0.5362569377990432,
+      "composite": 0.5396331975974753,
       "position": "DEF"
     },
     {
       "fplId": 62,
-      "composite": 0.2660358851674641,
+      "composite": 0.2577212155146086,
       "position": "DEF"
     },
     {
       "fplId": 63,
-      "composite": 0.18278325358851677,
+      "composite": 0.17441819199837116,
       "position": "DEF"
     },
     {
       "fplId": 64,
-      "composite": 0.5216464114832536,
+      "composite": 0.5257281584037463,
       "position": "DEF"
     },
     {
@@ -284,22 +289,22 @@
     },
     {
       "fplId": 67,
-      "composite": 0.5279565329407435,
+      "composite": 0.5287956937799043,
       "position": "MID"
     },
     {
       "fplId": 68,
-      "composite": 0.49951928597718076,
+      "composite": 0.4984703349282297,
       "position": "MID"
     },
     {
       "fplId": 70,
-      "composite": 0.27982131026867874,
+      "composite": 0.28071291866028714,
       "position": "MID"
     },
     {
       "fplId": 71,
-      "composite": 0.2951767758557233,
+      "composite": 0.29905789473684213,
       "position": "MID"
     },
     {
@@ -309,32 +314,32 @@
     },
     {
       "fplId": 73,
-      "composite": 0.35463021715126986,
+      "composite": 0.35546937799043066,
       "position": "MID"
     },
     {
       "fplId": 74,
-      "composite": 0.42575248435774754,
+      "composite": 0.42475598086124405,
       "position": "MID"
     },
     {
       "fplId": 75,
-      "composite": 0.365116047110784,
+      "composite": 0.36464401913875605,
       "position": "MID"
     },
     {
       "fplId": 77,
-      "composite": 0.5179217151269784,
+      "composite": 0.5186559808612441,
       "position": "MID"
     },
     {
       "fplId": 78,
-      "composite": 0.6223986382039014,
+      "composite": 0.6225559808612441,
       "position": "MID"
     },
     {
       "fplId": 79,
-      "composite": 0.27747799043062205,
+      "composite": 0.2837388599958394,
       "position": "FWD"
     },
     {
@@ -364,22 +369,22 @@
     },
     {
       "fplId": 85,
-      "composite": 0.61725225943647,
+      "composite": 0.6195702885518115,
       "position": "DEF"
     },
     {
       "fplId": 86,
-      "composite": 0.7579283727967939,
+      "composite": 0.7590297713981925,
       "position": "MID"
     },
     {
       "fplId": 87,
-      "composite": 0.6091002126528443,
+      "composite": 0.611569417580056,
       "position": "DEF"
     },
     {
       "fplId": 88,
-      "composite": 0.50572009569378,
+      "composite": 0.49715346635447427,
       "position": "DEF"
     },
     {
@@ -389,42 +394,42 @@
     },
     {
       "fplId": 94,
-      "composite": 0.5962675540833436,
+      "composite": 0.600096225412015,
       "position": "MID"
     },
     {
       "fplId": 95,
-      "composite": 0.775587841982579,
+      "composite": 0.7765318979266349,
       "position": "MID"
     },
     {
       "fplId": 96,
-      "composite": 0.7287862225493806,
+      "composite": 0.7269505582137161,
       "position": "MID"
     },
     {
       "fplId": 97,
-      "composite": 0.5602239193554984,
+      "composite": 0.5610106326422116,
       "position": "MID"
     },
     {
       "fplId": 98,
-      "composite": 0.6602396638449272,
+      "composite": 0.6587711323763957,
       "position": "MID"
     },
     {
       "fplId": 99,
-      "composite": 0.25990228192859777,
+      "composite": 0.2593253588516747,
       "position": "MID"
     },
     {
       "fplId": 100,
-      "composite": 0.28888113932850784,
+      "composite": 0.2878846358320043,
       "position": "MID"
     },
     {
       "fplId": 102,
-      "composite": 0.4798847380689487,
+      "composite": 0.4854441786283892,
       "position": "MID"
     },
     {
@@ -434,12 +439,12 @@
     },
     {
       "fplId": 105,
-      "composite": 0.6267898212898214,
+      "composite": 0.6267373737373738,
       "position": "MID"
     },
     {
       "fplId": 106,
-      "composite": 0.7355446570972888,
+      "composite": 0.7245881353581582,
       "position": "FWD"
     },
     {
@@ -449,7 +454,7 @@
     },
     {
       "fplId": 620,
-      "composite": 0.5828078149920256,
+      "composite": 0.5799858665037837,
       "position": "DEF"
     },
     {
@@ -479,22 +484,22 @@
     },
     {
       "fplId": 113,
-      "composite": 0.49896225412014894,
+      "composite": 0.4958379540081669,
       "position": "DEF"
     },
     {
       "fplId": 114,
-      "composite": 0.5028833067517279,
+      "composite": 0.5058060391145498,
       "position": "DEF"
     },
     {
       "fplId": 115,
-      "composite": 0.7087698564593302,
+      "composite": 0.70846750483559,
       "position": "DEF"
     },
     {
       "fplId": 117,
-      "composite": 0.2363587453482191,
+      "composite": 0.23222660649043633,
       "position": "DEF"
     },
     {
@@ -509,42 +514,42 @@
     },
     {
       "fplId": 122,
-      "composite": 0.603102874902875,
+      "composite": 0.6023161616161616,
       "position": "MID"
     },
     {
       "fplId": 123,
-      "composite": 0.6370533022533024,
+      "composite": 0.6355323232323233,
       "position": "MID"
     },
     {
       "fplId": 124,
-      "composite": 0.5438156954156954,
+      "composite": 0.5435010101010102,
       "position": "MID"
     },
     {
       "fplId": 125,
-      "composite": 0.45655757575757583,
+      "composite": 0.44951409749670623,
       "position": "FWD"
     },
     {
       "fplId": 126,
-      "composite": 0.2788259518259519,
+      "composite": 0.2738434343434344,
       "position": "MID"
     },
     {
       "fplId": 127,
-      "composite": 0.5312891996891997,
+      "composite": 0.5349080808080808,
       "position": "MID"
     },
     {
       "fplId": 129,
-      "composite": 0.6169336441336442,
+      "composite": 0.615779797979798,
       "position": "MID"
     },
     {
       "fplId": 130,
-      "composite": 0.6421774587985115,
+      "composite": 0.6456545024715238,
       "position": "DEF"
     },
     {
@@ -554,8 +559,13 @@
     },
     {
       "fplId": 138,
-      "composite": 0.34029090909090914,
+      "composite": 0.33481264822134393,
       "position": "FWD"
+    },
+    {
+      "fplId": 328,
+      "composite": 0.46278121641951436,
+      "position": "DEF"
     },
     {
       "fplId": 504,
@@ -599,37 +609,37 @@
     },
     {
       "fplId": 40,
-      "composite": 0.5947321392058235,
+      "composite": 0.5933160552897396,
       "position": "MID"
     },
     {
       "fplId": 101,
-      "composite": 0.3411702858544964,
+      "composite": 0.3499290271132377,
       "position": "MID"
     },
     {
       "fplId": 136,
-      "composite": 0.5941536416799575,
+      "composite": 0.5847623373321313,
       "position": "FWD"
     },
     {
       "fplId": 144,
-      "composite": 0.5128203083466242,
+      "composite": 0.515591864897576,
       "position": "DEF"
     },
     {
       "fplId": 145,
-      "composite": 0.41025890483785227,
+      "composite": 0.4072857805377403,
       "position": "DEF"
     },
     {
       "fplId": 149,
-      "composite": 0.14891387559808614,
+      "composite": 0.14468095286572333,
       "position": "DEF"
     },
     {
       "fplId": 151,
-      "composite": 0.436598086124402,
+      "composite": 0.43972238623638404,
       "position": "DEF"
     },
     {
@@ -639,32 +649,32 @@
     },
     {
       "fplId": 154,
-      "composite": 0.6156376722692513,
+      "composite": 0.616843965975545,
       "position": "MID"
     },
     {
       "fplId": 156,
-      "composite": 0.49988868441500023,
+      "composite": 0.49967889420521,
       "position": "MID"
     },
     {
       "fplId": 157,
-      "composite": 0.5934788778472989,
+      "composite": 0.5938984582668794,
       "position": "MID"
     },
     {
       "fplId": 158,
-      "composite": 0.2593754140596246,
+      "composite": 0.26068660287081347,
       "position": "MID"
     },
     {
       "fplId": 159,
-      "composite": 0.3549489633173844,
+      "composite": 0.3569944178628389,
       "position": "MID"
     },
     {
       "fplId": 161,
-      "composite": 0.13998630024945818,
+      "composite": 0.13956671982987776,
       "position": "MID"
     },
     {
@@ -679,7 +689,7 @@
     },
     {
       "fplId": 200,
-      "composite": 0.6080249867091974,
+      "composite": 0.6116028142567898,
       "position": "DEF"
     },
     {
@@ -714,7 +724,7 @@
     },
     {
       "fplId": 91,
-      "composite": 0.1072280701754386,
+      "composite": 0.10324710712952595,
       "position": "DEF"
     },
     {
@@ -799,7 +809,7 @@
     },
     {
       "fplId": 190,
-      "composite": 0.3453733693207377,
+      "composite": 0.3452684742158426,
       "position": "MID"
     },
     {
@@ -844,12 +854,12 @@
     },
     {
       "fplId": 42,
-      "composite": 0.596347073978653,
+      "composite": 0.5957177033492823,
       "position": "MID"
     },
     {
       "fplId": 153,
-      "composite": 0.5620893141945775,
+      "composite": 0.5641553836234688,
       "position": "DEF"
     },
     {
@@ -864,12 +874,7 @@
     },
     {
       "fplId": 202,
-      "composite": 0.7201010101010102,
-      "position": "DEF"
-    },
-    {
-      "fplId": 203,
-      "composite": 0.7581010101010103,
+      "composite": 0.7230741344011222,
       "position": "DEF"
     },
     {
@@ -879,27 +884,27 @@
     },
     {
       "fplId": 210,
-      "composite": 0.6107798225166647,
+      "composite": 0.6115140882509305,
       "position": "MID"
     },
     {
       "fplId": 211,
-      "composite": 0.4472908436592648,
+      "composite": 0.4537418926103138,
       "position": "MID"
     },
     {
       "fplId": 212,
-      "composite": 0.4050366826156301,
+      "composite": 0.408445773524721,
       "position": "MID"
     },
     {
       "fplId": 213,
-      "composite": 0.5170569255306099,
+      "composite": 0.5187352472089315,
       "position": "MID"
     },
     {
       "fplId": 214,
-      "composite": 0.429351122561649,
+      "composite": 0.4326028708133972,
       "position": "MID"
     },
     {
@@ -913,18 +918,13 @@
       "position": "FWD"
     },
     {
-      "fplId": 223,
-      "composite": 0.6782413609782032,
-      "position": "FWD"
-    },
-    {
       "fplId": 224,
-      "composite": 0.36622966507177046,
+      "composite": 0.37405575202829217,
       "position": "FWD"
     },
     {
       "fplId": 241,
-      "composite": 0.5664725800515276,
+      "composite": 0.5702488038277512,
       "position": "MID"
     },
     {
@@ -948,18 +948,18 @@
       "position": "MID"
     },
     {
-      "fplId": 643,
-      "composite": 0.3350717703349283,
-      "position": "DEF"
-    },
-    {
       "fplId": 647,
       "composite": 0.25454545454545463,
       "position": "MID"
     },
     {
+      "fplId": 686,
+      "composite": 0.25454545454545463,
+      "position": "GKP"
+    },
+    {
       "fplId": 209,
-      "composite": 0.555923076923077,
+      "composite": 0.5585454545454546,
       "position": "MID"
     },
     {
@@ -979,72 +979,72 @@
     },
     {
       "fplId": 229,
-      "composite": 0.8936842105263157,
+      "composite": 0.8973628219484882,
       "position": "DEF"
     },
     {
       "fplId": 230,
-      "composite": 0.616280701754386,
+      "composite": 0.6232851810377007,
       "position": "DEF"
     },
     {
       "fplId": 231,
-      "composite": 0.8715906432748538,
+      "composite": 0.8752188627597363,
       "position": "DEF"
     },
     {
       "fplId": 232,
-      "composite": 0.6850409356725147,
+      "composite": 0.6817654597486624,
       "position": "DEF"
     },
     {
       "fplId": 233,
-      "composite": 0.5818479532163743,
+      "composite": 0.5775142466094314,
       "position": "DEF"
     },
     {
       "fplId": 236,
-      "composite": 0.8914970760233918,
+      "composite": 0.8928607123870281,
       "position": "MID"
     },
     {
       "fplId": 238,
-      "composite": 0.7660584795321638,
-      "position": "MID"
-    },
-    {
-      "fplId": 239,
-      "composite": 0.7748362573099414,
+      "composite": 0.7653766613503457,
       "position": "MID"
     },
     {
       "fplId": 242,
-      "composite": 0.43344129554655864,
+      "composite": 0.4323923444976076,
       "position": "MID"
     },
     {
       "fplId": 243,
-      "composite": 0.5230368870895187,
+      "composite": 0.5246103136629452,
       "position": "MID"
     },
     {
       "fplId": 244,
-      "composite": 0.4571034637876743,
+      "composite": 0.4562118553960659,
       "position": "MID"
     },
     {
       "fplId": 245,
-      "composite": 0.4825483580746739,
+      "composite": 0.4844364699627858,
       "position": "MID"
     },
     {
       "fplId": 246,
-      "composite": 0.623327935222672,
+      "composite": 0.6267894736842105,
+      "position": "MID"
+    },
+    {
+      "fplId": 247,
+      "composite": 0.35,
       "position": "MID"
     },
     {
       "fplId": 249,
-      "composite": 0.7303976608187134,
+      "composite": 0.7296150521230612,
       "position": "FWD"
     },
     {
@@ -1069,57 +1069,57 @@
     },
     {
       "fplId": 253,
-      "composite": 0.7549510898458267,
+      "composite": 0.7577730383340686,
       "position": "DEF"
     },
     {
       "fplId": 255,
-      "composite": 0.6127756512493355,
+      "composite": 0.6151440723019671,
       "position": "DEF"
     },
     {
       "fplId": 256,
-      "composite": 0.7341674641148327,
+      "composite": 0.7370398045403646,
       "position": "DEF"
     },
     {
       "fplId": 257,
-      "composite": 0.6946586921850081,
+      "composite": 0.6921390953205064,
       "position": "DEF"
     },
     {
       "fplId": 258,
-      "composite": 0.5363195108984584,
+      "composite": 0.5322881559152557,
       "position": "DEF"
     },
     {
       "fplId": 261,
-      "composite": 0.6242655297918457,
+      "composite": 0.6254718234981393,
       "position": "MID"
     },
     {
       "fplId": 263,
-      "composite": 0.6226739868318817,
+      "composite": 0.6224117490696439,
       "position": "MID"
     },
     {
       "fplId": 265,
-      "composite": 0.4936640902956693,
+      "composite": 0.4970207336523127,
       "position": "MID"
     },
     {
       "fplId": 266,
-      "composite": 0.639803091645197,
+      "composite": 0.6389114832535886,
       "position": "MID"
     },
     {
       "fplId": 270,
-      "composite": 0.38650844477160273,
+      "composite": 0.3819455077086657,
       "position": "MID"
     },
     {
       "fplId": 271,
-      "composite": 0.403360446570973,
+      "composite": 0.4049256639622773,
       "position": "FWD"
     },
     {
@@ -1294,12 +1294,12 @@
     },
     {
       "fplId": 259,
-      "composite": 0.4986807549175971,
+      "composite": 0.4953548870564549,
       "position": "DEF"
     },
     {
       "fplId": 267,
-      "composite": 0.5170937103831842,
+      "composite": 0.5297860180754919,
       "position": "MID"
     },
     {
@@ -1328,13 +1328,8 @@
       "position": "DEF"
     },
     {
-      "fplId": 305,
-      "composite": 0.3037918660287082,
-      "position": "DEF"
-    },
-    {
       "fplId": 306,
-      "composite": 0.2990550239234451,
+      "composite": 0.29910541586073514,
       "position": "DEF"
     },
     {
@@ -1349,17 +1344,17 @@
     },
     {
       "fplId": 312,
-      "composite": 0.4777797202797204,
+      "composite": 0.478409090909091,
       "position": "MID"
     },
     {
       "fplId": 313,
-      "composite": 0.49508741258741273,
+      "composite": 0.49886363636363645,
       "position": "MID"
     },
     {
       "fplId": 315,
-      "composite": 0.422395104895105,
+      "composite": 0.4204545454545455,
       "position": "MID"
     },
     {
@@ -1369,7 +1364,7 @@
     },
     {
       "fplId": 318,
-      "composite": 0.4812412587412589,
+      "composite": 0.48522727272727284,
       "position": "MID"
     },
     {
@@ -1384,7 +1379,7 @@
     },
     {
       "fplId": 323,
-      "composite": 0.42585664335664347,
+      "composite": 0.42727272727272736,
       "position": "MID"
     },
     {
@@ -1404,12 +1399,12 @@
     },
     {
       "fplId": 571,
-      "composite": 0.5707486811434181,
+      "composite": 0.5759409888357258,
       "position": "MID"
     },
     {
       "fplId": 591,
-      "composite": 0.6023951048951051,
+      "composite": 0.6011363636363638,
       "position": "MID"
     },
     {
@@ -1419,37 +1414,37 @@
     },
     {
       "fplId": 640,
-      "composite": 0.8155813397129189,
+      "composite": 0.807755252756397,
       "position": "FWD"
     },
     {
       "fplId": 260,
-      "composite": 0.7262385187911504,
+      "composite": 0.7268678894205209,
       "position": "MID"
     },
     {
       "fplId": 327,
-      "composite": 0.6641278575225944,
+      "composite": 0.668008036693927,
       "position": "DEF"
     },
     {
       "fplId": 329,
-      "composite": 0.45691148325358855,
+      "composite": 0.4535352234551563,
       "position": "DEF"
     },
     {
       "fplId": 330,
-      "composite": 0.41060738968633714,
+      "composite": 0.40199036840974134,
       "position": "DEF"
     },
     {
       "fplId": 331,
-      "composite": 0.34059569377990434,
+      "composite": 0.3360604194238013,
       "position": "DEF"
     },
     {
       "fplId": 332,
-      "composite": 0.6310869218500799,
+      "composite": 0.6346143574603822,
       "position": "DEF"
     },
     {
@@ -1459,37 +1454,37 @@
     },
     {
       "fplId": 335,
-      "composite": 0.6741040158671738,
+      "composite": 0.6754152046783626,
       "position": "MID"
     },
     {
       "fplId": 339,
-      "composite": 0.568304645646751,
+      "composite": 0.5664165337586391,
       "position": "MID"
     },
     {
       "fplId": 343,
-      "composite": 0.2705610559031612,
+      "composite": 0.2692498670919724,
       "position": "MID"
     },
     {
       "fplId": 344,
-      "composite": 0.3979807590070748,
+      "composite": 0.39923950026581606,
       "position": "MID"
     },
     {
       "fplId": 345,
-      "composite": 0.561338833680939,
+      "composite": 0.5600276448697502,
       "position": "MID"
     },
     {
       "fplId": 346,
-      "composite": 0.5888763955342904,
+      "composite": 0.5732242216212469,
       "position": "FWD"
     },
     {
       "fplId": 347,
-      "composite": 0.6341395534290272,
+      "composite": 0.6310091186464184,
       "position": "FWD"
     },
     {
@@ -1554,17 +1549,17 @@
     },
     {
       "fplId": 357,
-      "composite": 0.8118269537480065,
+      "composite": 0.8116757779361363,
       "position": "DEF"
     },
     {
       "fplId": 358,
-      "composite": 0.6021275385433281,
+      "composite": 0.599053630368636,
       "position": "DEF"
     },
     {
       "fplId": 359,
-      "composite": 0.5881444976076555,
+      "composite": 0.5907648783467373,
       "position": "DEF"
     },
     {
@@ -1579,37 +1574,37 @@
     },
     {
       "fplId": 364,
-      "composite": 0.6164234449760766,
+      "composite": 0.6198500967117989,
       "position": "DEF"
     },
     {
       "fplId": 366,
-      "composite": 0.7723666748456223,
+      "composite": 0.7742023391812866,
       "position": "MID"
     },
     {
       "fplId": 367,
-      "composite": 0.7034104895104896,
+      "composite": 0.7029909090909091,
       "position": "MID"
     },
     {
       "fplId": 368,
-      "composite": 0.7478878624299677,
+      "composite": 0.7469438064859119,
       "position": "MID"
     },
     {
       "fplId": 369,
-      "composite": 0.6630018975176871,
+      "composite": 0.657966932482722,
       "position": "MID"
     },
     {
       "fplId": 370,
-      "composite": 0.5411057211794054,
+      "composite": 0.5409483785220627,
       "position": "MID"
     },
     {
       "fplId": 372,
-      "composite": 0.5737031570768414,
+      "composite": 0.5786332270069113,
       "position": "MID"
     },
     {
@@ -1629,7 +1624,7 @@
     },
     {
       "fplId": 379,
-      "composite": 0.5829170122275387,
+      "composite": 0.5836996209231908,
       "position": "FWD"
     },
     {
@@ -1659,12 +1654,12 @@
     },
     {
       "fplId": 155,
-      "composite": 0.7638808244387193,
+      "composite": 0.7627794258373206,
       "position": "MID"
     },
     {
       "fplId": 237,
-      "composite": 0.6741828487302173,
+      "composite": 0.6777492822966508,
       "position": "MID"
     },
     {
@@ -1679,42 +1674,42 @@
     },
     {
       "fplId": 387,
-      "composite": 0.883139393939394,
+      "composite": 0.8828874342529438,
       "position": "DEF"
     },
     {
       "fplId": 388,
-      "composite": 0.8790095693779906,
+      "composite": 0.8786064338796703,
       "position": "DEF"
     },
     {
       "fplId": 389,
-      "composite": 0.840105475810739,
+      "composite": 0.8441368307939418,
       "position": "DEF"
     },
     {
       "fplId": 390,
-      "composite": 0.8162762360446572,
+      "composite": 0.8202068071532798,
       "position": "DEF"
     },
     {
       "fplId": 391,
-      "composite": 0.8279545986177566,
+      "composite": 0.8276018550567263,
       "position": "DEF"
     },
     {
       "fplId": 392,
-      "composite": 0.8233054758107392,
+      "composite": 0.8232046919361591,
       "position": "DEF"
     },
     {
       "fplId": 393,
-      "composite": 0.7103037214247743,
+      "composite": 0.7135288054113362,
       "position": "DEF"
     },
     {
       "fplId": 395,
-      "composite": 0.4348563530037215,
+      "composite": 0.4263905075389958,
       "position": "DEF"
     },
     {
@@ -1724,32 +1719,32 @@
     },
     {
       "fplId": 397,
-      "composite": 0.8867446121130332,
+      "composite": 0.8872166400850612,
       "position": "MID"
     },
     {
       "fplId": 398,
-      "composite": 0.8609743017216702,
+      "composite": 0.8614987772461458,
       "position": "MID"
     },
     {
       "fplId": 399,
-      "composite": 0.8809439373492006,
+      "composite": 0.8809963849016482,
       "position": "MID"
     },
     {
       "fplId": 400,
-      "composite": 0.870579205005521,
+      "composite": 0.8707889952153112,
       "position": "MID"
     },
     {
       "fplId": 411,
-      "composite": 0.8949873471557683,
+      "composite": 0.893422129764464,
       "position": "FWD"
     },
     {
       "fplId": 481,
-      "composite": 0.8062922504396189,
+      "composite": 0.8046139287612973,
       "position": "MID"
     },
     {
@@ -1784,12 +1779,12 @@
     },
     {
       "fplId": 43,
-      "composite": 0.3993598699546068,
+      "composite": 0.4059682615629985,
       "position": "MID"
     },
     {
       "fplId": 162,
-      "composite": 0.38268506113769274,
+      "composite": 0.3854123338649655,
       "position": "MID"
     },
     {
@@ -1809,37 +1804,37 @@
     },
     {
       "fplId": 415,
-      "composite": 0.7809532572690467,
+      "composite": 0.7812679425837321,
       "position": "MID"
     },
     {
       "fplId": 417,
-      "composite": 0.6562552365762893,
+      "composite": 0.658976401189951,
       "position": "DEF"
     },
     {
       "fplId": 418,
-      "composite": 0.7789096225412016,
+      "composite": 0.7784057031683012,
       "position": "DEF"
     },
     {
       "fplId": 421,
-      "composite": 0.6051938330675173,
+      "composite": 0.6082173493049194,
       "position": "DEF"
     },
     {
       "fplId": 422,
-      "composite": 0.7200113769271664,
+      "composite": 0.7194570656169761,
       "position": "DEF"
     },
     {
       "fplId": 423,
-      "composite": 0.512087985114301,
+      "composite": 0.5035717477122853,
       "position": "DEF"
     },
     {
       "fplId": 424,
-      "composite": 0.2750119617224881,
+      "composite": 0.2705270793036751,
       "position": "DEF"
     },
     {
@@ -1849,27 +1844,32 @@
     },
     {
       "fplId": 427,
-      "composite": 0.753582452050873,
+      "composite": 0.7516418926103137,
+      "position": "MID"
+    },
+    {
+      "fplId": 428,
+      "composite": 0.7527047846889953,
       "position": "MID"
     },
     {
       "fplId": 429,
-      "composite": 0.6792832167832168,
+      "composite": 0.6795454545454547,
       "position": "MID"
     },
     {
       "fplId": 430,
-      "composite": 0.6844112419744,
+      "composite": 0.6858273258904839,
       "position": "MID"
     },
     {
       "fplId": 431,
-      "composite": 0.46778964953175484,
+      "composite": 0.4735064327485381,
       "position": "MID"
     },
     {
       "fplId": 432,
-      "composite": 0.5410575757575758,
+      "composite": 0.541739393939394,
       "position": "MID"
     },
     {
@@ -1894,7 +1894,7 @@
     },
     {
       "fplId": 440,
-      "composite": 0.5721599149388623,
+      "composite": 0.5580729584171232,
       "position": "FWD"
     },
     {
@@ -1903,8 +1903,13 @@
       "position": "DEF"
     },
     {
+      "fplId": 684,
+      "composite": 0.24659090909090914,
+      "position": "DEF"
+    },
+    {
       "fplId": 405,
-      "composite": 0.41529783666625775,
+      "composite": 0.41692371079213186,
       "position": "MID"
     },
     {
@@ -1919,52 +1924,52 @@
     },
     {
       "fplId": 445,
-      "composite": 0.5994534821903243,
+      "composite": 0.6021242548666962,
       "position": "DEF"
     },
     {
       "fplId": 446,
-      "composite": 0.5489856459330145,
+      "composite": 0.5521603379822866,
       "position": "DEF"
     },
     {
       "fplId": 449,
-      "composite": 0.45788623072833606,
+      "composite": 0.4496723449500606,
       "position": "DEF"
     },
     {
       "fplId": 453,
-      "composite": 0.6614206436838016,
+      "composite": 0.6596374269005849,
       "position": "MID"
     },
     {
       "fplId": 454,
-      "composite": 0.2943162802110171,
+      "composite": 0.29741068580542274,
       "position": "MID"
     },
     {
       "fplId": 456,
-      "composite": 0.4385677421993212,
+      "composite": 0.44302578415736316,
       "position": "MID"
     },
     {
       "fplId": 457,
-      "composite": 0.6152735451682821,
+      "composite": 0.6140672514619884,
       "position": "MID"
     },
     {
       "fplId": 458,
-      "composite": 0.3593203287940131,
+      "composite": 0.3690231259968103,
       "position": "MID"
     },
     {
       "fplId": 459,
-      "composite": 0.5470918087760194,
+      "composite": 0.5465148856990962,
       "position": "MID"
     },
     {
       "fplId": 460,
-      "composite": 0.3214431358115569,
+      "composite": 0.3236459330143541,
       "position": "MID"
     },
     {
@@ -2029,12 +2034,12 @@
     },
     {
       "fplId": 167,
-      "composite": 0.40608931419457733,
+      "composite": 0.4107849663684904,
       "position": "FWD"
     },
     {
       "fplId": 201,
-      "composite": 0.838054226475279,
+      "composite": 0.8376006990396689,
       "position": "DEF"
     },
     {
@@ -2049,22 +2054,27 @@
     },
     {
       "fplId": 469,
-      "composite": 0.6484167995746943,
+      "composite": 0.6505332609408757,
       "position": "DEF"
     },
     {
       "fplId": 471,
-      "composite": 0.5624401913875599,
+      "composite": 0.5540247378601242,
+      "position": "DEF"
+    },
+    {
+      "fplId": 472,
+      "composite": 0.615859377651091,
       "position": "DEF"
     },
     {
       "fplId": 473,
-      "composite": 0.6365103668261562,
+      "composite": 0.639029963690658,
       "position": "DEF"
     },
     {
       "fplId": 474,
-      "composite": 0.3357267410951621,
+      "composite": 0.3312922506136392,
       "position": "DEF"
     },
     {
@@ -2074,37 +2084,37 @@
     },
     {
       "fplId": 478,
-      "composite": 0.31869750132908026,
+      "composite": 0.3143134027848473,
       "position": "DEF"
     },
     {
       "fplId": 480,
-      "composite": 0.8451603893182841,
+      "composite": 0.8459471026049973,
       "position": "MID"
     },
     {
       "fplId": 482,
-      "composite": 0.6667703758230075,
+      "composite": 0.6664032429558746,
       "position": "MID"
     },
     {
       "fplId": 483,
-      "composite": 0.5146898540056435,
+      "composite": 0.5158437001594897,
       "position": "MID"
     },
     {
       "fplId": 488,
-      "composite": 0.5753443749233222,
+      "composite": 0.5764457735247209,
       "position": "MID"
     },
     {
       "fplId": 489,
-      "composite": 0.439858095121253,
+      "composite": 0.43744550770866564,
       "position": "MID"
     },
     {
       "fplId": 491,
-      "composite": 0.6261828814460393,
+      "composite": 0.6238350553590828,
       "position": "FWD"
     },
     {
@@ -2134,17 +2144,17 @@
     },
     {
       "fplId": 112,
-      "composite": 0.6510805422647529,
+      "composite": 0.654154450439445,
       "position": "DEF"
     },
     {
       "fplId": 401,
-      "composite": 0.6272091972355132,
+      "composite": 0.6225135450616002,
       "position": "FWD"
     },
     {
       "fplId": 455,
-      "composite": 0.3532433852697011,
+      "composite": 0.35654758107389695,
       "position": "MID"
     },
     {
@@ -2164,32 +2174,32 @@
     },
     {
       "fplId": 498,
-      "composite": 0.7381682615629985,
+      "composite": 0.7421492246089112,
       "position": "DEF"
     },
     {
       "fplId": 499,
-      "composite": 0.5797472089314195,
+      "composite": 0.5821660219213411,
       "position": "DEF"
     },
     {
       "fplId": 502,
-      "composite": 0.5681916533758641,
+      "composite": 0.5714671292997162,
       "position": "DEF"
     },
     {
       "fplId": 503,
-      "composite": 0.5334431153641681,
+      "composite": 0.5305203830013461,
       "position": "DEF"
     },
     {
       "fplId": 506,
-      "composite": 0.3012208931419459,
+      "composite": 0.2966352268485528,
       "position": "DEF"
     },
     {
       "fplId": 508,
-      "composite": 0.24854253056884643,
+      "composite": 0.24446078364835375,
       "position": "DEF"
     },
     {
@@ -2204,42 +2214,42 @@
     },
     {
       "fplId": 512,
-      "composite": 0.590413425755531,
+      "composite": 0.5896791600212654,
       "position": "MID"
     },
     {
       "fplId": 514,
-      "composite": 0.6500962867541816,
+      "composite": 0.6512501329080277,
       "position": "MID"
     },
     {
       "fplId": 515,
-      "composite": 0.6101223776223778,
+      "composite": 0.6102272727272728,
       "position": "MID"
     },
     {
       "fplId": 516,
-      "composite": 0.5387143704248969,
+      "composite": 0.5423856990962256,
       "position": "MID"
     },
     {
       "fplId": 519,
-      "composite": 0.30987181531918384,
+      "composite": 0.31280887825624676,
       "position": "MID"
     },
     {
       "fplId": 520,
-      "composite": 0.5703846358320044,
+      "composite": 0.569020999468368,
       "position": "MID"
     },
     {
       "fplId": 521,
-      "composite": 0.44743006993007006,
+      "composite": 0.44659090909090915,
       "position": "MID"
     },
     {
       "fplId": 522,
-      "composite": 0.4444548112706008,
+      "composite": 0.4458184476342372,
       "position": "MID"
     },
     {
@@ -2249,12 +2259,12 @@
     },
     {
       "fplId": 525,
-      "composite": 0.5480031693452747,
+      "composite": 0.5519367357788412,
       "position": "MID"
     },
     {
       "fplId": 526,
-      "composite": 0.2923670919723552,
+      "composite": 0.29549752675496394,
       "position": "FWD"
     },
     {
@@ -2264,7 +2274,7 @@
     },
     {
       "fplId": 501,
-      "composite": 0.4442717703349282,
+      "composite": 0.44684175913671986,
       "position": "DEF"
     },
     {
@@ -2279,22 +2289,22 @@
     },
     {
       "fplId": 533,
-      "composite": 0.6393138755980861,
+      "composite": 0.6387091723506058,
       "position": "DEF"
     },
     {
       "fplId": 534,
-      "composite": 0.37453492822966505,
+      "composite": 0.36627065051409957,
       "position": "DEF"
     },
     {
       "fplId": 536,
-      "composite": 0.3805138755980861,
+      "composite": 0.3725519495062608,
       "position": "DEF"
     },
     {
       "fplId": 539,
-      "composite": 0.2652822966507177,
+      "composite": 0.2668444467067087,
       "position": "DEF"
     },
     {
@@ -2304,23 +2314,23 @@
     },
     {
       "fplId": 543,
-      "composite": 0.40815921972764074,
+      "composite": 0.41167320574162675,
+      "position": "MID"
+    },
+    {
+      "fplId": 545,
+      "composite": 0.24840861244019136,
       "position": "MID"
     },
     {
       "fplId": 550,
-      "composite": 0.12728391608391607,
+      "composite": 0.1266545454545454,
       "position": "MID"
     },
     {
       "fplId": 551,
-      "composite": 0.13229525211630472,
+      "composite": 0.13203301435406695,
       "position": "MID"
-    },
-    {
-      "fplId": 552,
-      "composite": 0.3539665071770335,
-      "position": "FWD"
     },
     {
       "fplId": 612,
@@ -2356,6 +2366,11 @@
       "fplId": 677,
       "composite": 0.0795454545454545,
       "position": "DEF"
+    },
+    {
+      "fplId": 685,
+      "composite": 0.0795454545454545,
+      "position": "MID"
     }
   ],
   "squads": [
@@ -2365,21 +2380,22 @@
       "description": "Built for a Wildcard now, not for GW1: points per 90 this season (anchored to last season so five hot games don't outweigh a proven record), the fixtures from GW17–GW22 (home games weighted up), and how reliably each player has started. Anyone FPL flags as injured, suspended or under 75% to play is left out. Spends the full £100m.",
       "rules": "£100m, max 3 per club. Picks maximise expected points: this-season pts/90 blended with last season's (equal weight after five full games, this season taking over as minutes build) × fixture factor for GW17–GW22 × share of minutes played. Starters need 3+ starts this season and composite ≥ 0.55. No ownership filter.",
       "feasible": true,
-      "totalCost": 99.9,
-      "remainingBank": 0.1,
+      "totalCost": 100,
+      "remainingBank": 0,
       "budgetCap": 100,
-      "objectiveValue": 59.2282956,
+      "objectiveValue": 59.88392068,
       "clubDistribution": {
         "BHA": 3,
         "ARS": 1,
         "EVE": 1,
-        "MCI": 1,
-        "LEE": 2,
-        "NEW": 1,
         "LIV": 1,
+        "MCI": 1,
         "CHE": 2,
+        "NEW": 1,
+        "LEE": 2,
         "BRE": 1,
-        "IPS": 2
+        "NFO": 1,
+        "IPS": 1
       },
       "clubsAtCap": [
         "BHA"
@@ -2392,13 +2408,13 @@
           "position": "GKP",
           "team": "BHA",
           "price": 4.9,
-          "ownership": 28.1,
+          "ownership": 28.3,
           "role": "start",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1350,
-          "primaryPpgRaw": 5.466666666666667,
-          "primaryPpgShrunk": 4.955263157894737,
+          "primaryStarts": 16,
+          "primaryMinutes": 1440,
+          "primaryPpgRaw": 5.625,
+          "primaryPpgShrunk": 5.100250626566416,
           "components": {
             "provenOutput": 1,
             "openingFixtures": 0.4666666666666666,
@@ -2408,7 +2424,7 @@
           "euRotation": "UECL",
           "isFirstChoiceGkp": true,
           "dataTier": 1,
-          "why": "15 starts, 5.5 pts/90 this season"
+          "why": "16 starts, 5.6 pts/90 this season"
         },
         {
           "fplId": 4,
@@ -2417,23 +2433,23 @@
           "position": "DEF",
           "team": "ARS",
           "price": 8.3,
-          "ownership": 30.2,
+          "ownership": 30.4,
           "role": "start",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1350,
-          "primaryPpgRaw": 5.466666666666667,
-          "primaryPpgShrunk": 5.81,
+          "primaryStarts": 16,
+          "primaryMinutes": 1440,
+          "primaryPpgRaw": 5.3125,
+          "primaryPpgShrunk": 5.6761904761904765,
           "components": {
-            "provenOutput": 0.9831932773109243,
+            "provenOutput": 0.9663865546218487,
             "openingFixtures": 1,
             "minutesSecurity": 0.85
           },
-          "composite": 0.962436974789916,
+          "composite": 0.954873949579832,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "15 starts, 5.5 pts/90 this season, one of the best runs of fixtures coming up, 30% owned across the game, midweek Champions League fixtures may cost him minutes"
+          "why": "16 starts, 5.3 pts/90 this season, one of the best runs of fixtures coming up, 30% owned across the game, midweek Champions League fixtures may cost him minutes"
         },
         {
           "fplId": 115,
@@ -2442,23 +2458,23 @@
           "position": "DEF",
           "team": "BHA",
           "price": 5.8,
-          "ownership": 54.2,
+          "ownership": 54.5,
           "role": "start",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1228,
-          "primaryPpgRaw": 6.669381107491857,
-          "primaryPpgShrunk": 6.324837260474924,
+          "primaryStarts": 16,
+          "primaryMinutes": 1314,
+          "primaryPpgRaw": 7.191780821917808,
+          "primaryPpgShrunk": 6.730769230769231,
           "components": {
             "provenOutput": 1,
             "openingFixtures": 0.4666666666666666,
-            "minutesSecurity": 0.9156592592592592
+            "minutesSecurity": 0.9398666666666667
           },
-          "composite": 0.7964651851851852,
+          "composite": 0.8013066666666666,
           "euRotation": "UECL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "15 starts, 6.7 pts/90 this season, 54% owned across the game"
+          "why": "16 starts, 7.2 pts/90 this season, 55% owned across the game"
         },
         {
           "fplId": 330,
@@ -2467,7 +2483,7 @@
           "position": "DEF",
           "team": "LEE",
           "price": 4.9,
-          "ownership": 12.2,
+          "ownership": 12.3,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 15,
@@ -2475,11 +2491,11 @@
           "primaryPpgRaw": 5.8804780876494025,
           "primaryPpgShrunk": 5.144314050540607,
           "components": {
-            "provenOutput": 0.9411764705882353,
+            "provenOutput": 0.9327731092436975,
             "openingFixtures": 0.266666666666667,
             "minutesSecurity": 0.9718518518518519
           },
-          "composite": 0.7112331154684097,
+          "composite": 0.7074516028633677,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2491,8 +2507,8 @@
           "name": "Neto",
           "position": "MID",
           "team": "CHE",
-          "price": 6.5,
-          "ownership": 5.1,
+          "price": 6.6,
+          "ownership": 5.3,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 13,
@@ -2500,11 +2516,11 @@
           "primaryPpgRaw": 5.725806451612903,
           "primaryPpgShrunk": 5.310113106246421,
           "components": {
-            "provenOutput": 0.84,
+            "provenOutput": 0.8506493506493507,
             "openingFixtures": 0.9333333333333336,
             "minutesSecurity": 0.8506666666666667
           },
-          "composite": 0.8748000000000001,
+          "composite": 0.8795922077922079,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2517,7 +2533,7 @@
           "position": "MID",
           "team": "CHE",
           "price": 8,
-          "ownership": 42,
+          "ownership": 42.2,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 15,
@@ -2525,11 +2541,11 @@
           "primaryPpgRaw": 5.007518796992481,
           "primaryPpgShrunk": 4.913897643189915,
           "components": {
-            "provenOutput": 0.76,
+            "provenOutput": 0.7662337662337663,
             "openingFixtures": 0.9333333333333336,
             "minutesSecurity": 0.9940740740740741
           },
-          "composite": 0.8674814814814815,
+          "composite": 0.8702866762866763,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2542,7 +2558,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 8.1,
-          "ownership": 37,
+          "ownership": 37.2,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2550,11 +2566,11 @@
           "primaryPpgRaw": 5.995457986373959,
           "primaryPpgShrunk": 5.676158572755767,
           "components": {
-            "provenOutput": 0.92,
+            "provenOutput": 0.9155844155844156,
             "openingFixtures": 0.8,
             "minutesSecurity": 0.8426962962962963
           },
-          "composite": 0.8625392592592592,
+          "composite": 0.8605522462722462,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2567,23 +2583,23 @@
           "position": "MID",
           "team": "BHA",
           "price": 6.4,
-          "ownership": 49.6,
+          "ownership": 49.7,
           "role": "start",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1330,
-          "primaryPpgRaw": 6.225563909774436,
-          "primaryPpgShrunk": 5.736477019862091,
+          "primaryStarts": 16,
+          "primaryMinutes": 1420,
+          "primaryPpgRaw": 6.338028169014085,
+          "primaryPpgShrunk": 5.845416628531831,
           "components": {
-            "provenOutput": 0.9333333333333333,
+            "provenOutput": 0.9285714285714286,
             "openingFixtures": 0.4666666666666666,
-            "minutesSecurity": 0.9443703703703704
+            "minutesSecurity": 0.95
           },
-          "composite": 0.7722074074074075,
+          "composite": 0.7711904761904762,
           "euRotation": "UECL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "15 starts, 6.2 pts/90 this season, 50% owned across the game"
+          "why": "16 starts, 6.3 pts/90 this season, 50% owned across the game"
         },
         {
           "fplId": 453,
@@ -2592,7 +2608,7 @@
           "position": "MID",
           "team": "NEW",
           "price": 6.5,
-          "ownership": 23.5,
+          "ownership": 24.1,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2600,11 +2616,11 @@
           "primaryPpgRaw": 6.2508858965272855,
           "primaryPpgShrunk": 5.921767891526163,
           "components": {
-            "provenOutput": 0.9533333333333334,
+            "provenOutput": 0.935064935064935,
             "openingFixtures": 0.1666666666666664,
             "minutesSecurity": 1
           },
-          "composite": 0.6873333333333334,
+          "composite": 0.679112554112554,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2617,7 +2633,7 @@
           "position": "FWD",
           "team": "MCI",
           "price": 15.9,
-          "ownership": 78.6,
+          "ownership": 78.7,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2642,23 +2658,23 @@
           "position": "FWD",
           "team": "EVE",
           "price": 5.7,
-          "ownership": 11.4,
+          "ownership": 11.3,
           "role": "start",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1242,
-          "primaryPpgRaw": 5.36231884057971,
-          "primaryPpgShrunk": 5.134239849337488,
+          "primaryStarts": 16,
+          "primaryMinutes": 1332,
+          "primaryPpgRaw": 5.135135135135135,
+          "primaryPpgShrunk": 4.9759449074517565,
           "components": {
-            "provenOutput": 0.6333333333333333,
+            "provenOutput": 0.6428571428571429,
             "openingFixtures": 0.5333333333333333,
-            "minutesSecurity": 0.968
+            "minutesSecurity": 0.9946666666666667
           },
-          "composite": 0.6652666666666667,
+          "composite": 0.6748857142857143,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "15 starts, 5.4 pts/90 this season"
+          "why": "16 starts, 5.1 pts/90 this season"
         }
       ],
       "bench": [
@@ -2675,7 +2691,7 @@
           "primaryStarts": 4,
           "primaryMinutes": 360,
           "primaryPpgRaw": 1.75,
-          "primaryPpgShrunk": 1.8518518518518519,
+          "primaryPpgShrunk": 1.7962962962962963,
           "components": {
             "provenOutput": 0,
             "openingFixtures": 0.39999999999999986,
@@ -2702,11 +2718,11 @@
           "primaryPpgRaw": 5,
           "primaryPpgShrunk": 4.865933503017496,
           "components": {
-            "provenOutput": 0.8991596638655462,
+            "provenOutput": 0.8907563025210085,
             "openingFixtures": 0.266666666666667,
             "minutesSecurity": 0.9946666666666667
           },
-          "composite": 0.6968885154061626,
+          "composite": 0.6931070028011206,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2719,7 +2735,7 @@
           "position": "DEF",
           "team": "BRE",
           "price": 4.7,
-          "ownership": 6,
+          "ownership": 6.2,
           "role": "bench",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 15,
@@ -2738,29 +2754,29 @@
           "why": "15 starts, 4.5 pts/90 this season"
         },
         {
-          "fplId": 316,
-          "fplCode": 543968,
-          "name": "Emersonn",
+          "fplId": 167,
+          "fplCode": 463034,
+          "name": "Delap",
           "position": "FWD",
-          "team": "IPS",
+          "team": "NFO",
           "price": 5.3,
-          "ownership": 2.2,
+          "ownership": 1.7,
           "role": "bench",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 14,
-          "primaryMinutes": 930,
-          "primaryPpgRaw": 4.354838709677419,
-          "primaryPpgShrunk": 4.180170062570191,
+          "primaryStarts": 13,
+          "primaryMinutes": 1060,
+          "primaryPpgRaw": 4.669811320754717,
+          "primaryPpgShrunk": 4.383414598646387,
           "components": {
-            "provenOutput": 0.13333333333333333,
-            "openingFixtures": 0.39999999999999986,
-            "minutesSecurity": 0.8355555555555555
+            "provenOutput": 0.21428571428571427,
+            "openingFixtures": 0.3333333333333334,
+            "minutesSecurity": 0.8340740740740742
           },
-          "composite": 0.36711111111111105,
+          "composite": 0.379910052910053,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "14 starts, 4.4 pts/90 this season"
+          "why": "13 starts, 4.7 pts/90 this season"
         }
       ]
     },
@@ -2773,16 +2789,16 @@
       "totalCost": 99.9,
       "remainingBank": 0.1,
       "budgetCap": 100,
-      "objectiveValue": 4.19093589,
+      "objectiveValue": 4.19993407,
       "clubDistribution": {
         "MCI": 2,
         "BHA": 1,
         "ARS": 3,
         "CHE": 1,
-        "LEE": 1,
-        "LIV": 1,
-        "TOT": 2,
         "NEW": 1,
+        "LIV": 1,
+        "LEE": 1,
+        "TOT": 2,
         "CRY": 1,
         "FUL": 1,
         "HUL": 1
@@ -2823,7 +2839,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 8.3,
-          "ownership": 30.2,
+          "ownership": 30.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -2848,7 +2864,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 5.6,
-          "ownership": 40.2,
+          "ownership": 40,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 22,
@@ -2873,7 +2889,7 @@
           "position": "DEF",
           "team": "BHA",
           "price": 5.8,
-          "ownership": 54.2,
+          "ownership": 54.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 17,
@@ -2898,7 +2914,7 @@
           "position": "DEF",
           "team": "TOT",
           "price": 5.2,
-          "ownership": 20.6,
+          "ownership": 20.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 36,
@@ -2923,7 +2939,7 @@
           "position": "MID",
           "team": "MCI",
           "price": 7.5,
-          "ownership": 18.5,
+          "ownership": 18.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 19,
@@ -2931,11 +2947,11 @@
           "primaryPpgRaw": 6.856659142212189,
           "primaryPpgShrunk": 6.856659142212189,
           "components": {
-            "provenOutput": 0.9923076923076923,
+            "provenOutput": 0.9924242424242424,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.6606637426900585
           },
-          "composite": 0.8809439373492006,
+          "composite": 0.8809963849016482,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2948,7 +2964,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 8.1,
-          "ownership": 37,
+          "ownership": 37.1,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 27,
@@ -2956,11 +2972,11 @@
           "primaryPpgRaw": 4.738837405223252,
           "primaryPpgShrunk": 4.738837405223252,
           "components": {
-            "provenOutput": 0.7307692307692307,
+            "provenOutput": 0.7348484848484849,
             "openingFixtures": 0.840909090909091,
             "minutesSecurity": 0.7460116959064327
           },
-          "composite": 0.7723666748456223,
+          "composite": 0.7742023391812866,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2973,7 +2989,7 @@
           "position": "MID",
           "team": "NEW",
           "price": 6.5,
-          "ownership": 23.5,
+          "ownership": 23.8,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 19,
@@ -2981,11 +2997,11 @@
           "primaryPpgRaw": 4.889800102511533,
           "primaryPpgShrunk": 4.889800102511533,
           "components": {
-            "provenOutput": 0.7615384615384615,
+            "provenOutput": 0.7575757575757576,
             "openingFixtures": 0.4545454545454547,
             "minutesSecurity": 0.7981871345029239
           },
-          "composite": 0.6614206436838016,
+          "composite": 0.6596374269005849,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2998,7 +3014,7 @@
           "position": "MID",
           "team": "CHE",
           "price": 8,
-          "ownership": 42,
+          "ownership": 42.1,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 37,
@@ -3006,11 +3022,11 @@
           "primaryPpgRaw": 4.637195121951219,
           "primaryPpgShrunk": 4.637195121951219,
           "components": {
-            "provenOutput": 0.7076923076923077,
+            "provenOutput": 0.7045454545454546,
             "openingFixtures": 0.22727272727272735,
             "minutesSecurity": 0.9836257309941521
           },
-          "composite": 0.5947321392058235,
+          "composite": 0.5933160552897396,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3023,7 +3039,7 @@
           "position": "FWD",
           "team": "MCI",
           "price": 15.9,
-          "ownership": 78.6,
+          "ownership": 78.7,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 34,
@@ -3031,11 +3047,11 @@
           "primaryPpgRaw": 7.2841178462580425,
           "primaryPpgShrunk": 7.2841178462580425,
           "components": {
-            "provenOutput": 0.96,
+            "provenOutput": 0.9565217391304348,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.8035730994152046
           },
-          "composite": 0.8949873471557683,
+          "composite": 0.893422129764464,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3048,7 +3064,7 @@
           "position": "FWD",
           "team": "LEE",
           "price": 6.4,
-          "ownership": 26.9,
+          "ownership": 27.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3056,11 +3072,11 @@
           "primaryPpgRaw": 4.696802646085998,
           "primaryPpgShrunk": 4.696802646085998,
           "components": {
-            "provenOutput": 0.6,
+            "provenOutput": 0.5652173913043478,
             "openingFixtures": 0.3863636363636365,
             "minutesSecurity": 0.9182456140350878
           },
-          "composite": 0.5888763955342904,
+          "composite": 0.5732242216212469,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3133,11 +3149,11 @@
           "primaryPpgRaw": 2.5961538461538463,
           "primaryPpgShrunk": 2.5961538461538463,
           "components": {
-            "provenOutput": 0,
+            "provenOutput": 0.007575757575757576,
             "openingFixtures": 0.7272727272727275,
             "minutesSecurity": 0.7524561403508772
           },
-          "composite": 0.4050366826156301,
+          "composite": 0.408445773524721,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3179,16 +3195,16 @@
       "totalCost": 100,
       "remainingBank": 0,
       "budgetCap": 100,
-      "objectiveValue": 8.87322455,
+      "objectiveValue": 8.8607236,
       "clubDistribution": {
         "MCI": 3,
-        "LEE": 1,
         "LIV": 2,
+        "LEE": 1,
         "NFO": 2,
         "ARS": 3,
         "TOT": 2,
-        "IPS": 1,
-        "FUL": 1
+        "FUL": 1,
+        "IPS": 1
       },
       "clubsAtCap": [
         "MCI",
@@ -3235,11 +3251,11 @@
           "primaryPpgRaw": 5.189781021897811,
           "primaryPpgShrunk": 5.189781021897811,
           "components": {
-            "provenOutput": 0.9263157894736842,
+            "provenOutput": 0.925531914893617,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.5441988304093567
           },
-          "composite": 0.8279545986177566,
+          "composite": 0.8276018550567263,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3252,7 +3268,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 8.3,
-          "ownership": 30.2,
+          "ownership": 30.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3277,7 +3293,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 5.6,
-          "ownership": 40.2,
+          "ownership": 39.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 22,
@@ -3285,11 +3301,11 @@
           "primaryPpgRaw": 5.780789628756629,
           "primaryPpgShrunk": 5.780789628756629,
           "components": {
-            "provenOutput": 0.9894736842105263,
+            "provenOutput": 0.9893617021276596,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.6787076023391813
           },
-          "composite": 0.7957774056353004,
+          "composite": 0.7957270136980105,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3302,7 +3318,7 @@
           "position": "DEF",
           "team": "TOT",
           "price": 5.2,
-          "ownership": 20.6,
+          "ownership": 20.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 36,
@@ -3310,11 +3326,11 @@
           "primaryPpgRaw": 4.149532710280374,
           "primaryPpgShrunk": 4.149532710280374,
           "components": {
-            "provenOutput": 0.6421052631578947,
+            "provenOutput": 0.648936170212766,
             "openingFixtures": 0.47727272727272757,
             "minutesSecurity": 0.9754385964912281
           },
-          "composite": 0.6510805422647529,
+          "composite": 0.654154450439445,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3326,8 +3342,8 @@
           "name": "Cherki",
           "position": "MID",
           "team": "MCI",
-          "price": 7.5,
-          "ownership": 18.5,
+          "price": 7.4,
+          "ownership": 18.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 19,
@@ -3335,11 +3351,11 @@
           "primaryPpgRaw": 6.856659142212189,
           "primaryPpgShrunk": 6.856659142212189,
           "components": {
-            "provenOutput": 0.9923076923076923,
+            "provenOutput": 0.9924242424242424,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.6606637426900585
           },
-          "composite": 0.8809439373492006,
+          "composite": 0.8809963849016482,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3352,7 +3368,7 @@
           "position": "MID",
           "team": "NFO",
           "price": 8,
-          "ownership": 15.8,
+          "ownership": 15.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 35,
@@ -3360,11 +3376,11 @@
           "primaryPpgRaw": 5.4563044179297,
           "primaryPpgShrunk": 5.4563044179297,
           "components": {
-            "provenOutput": 0.8846153846153846,
+            "provenOutput": 0.8863636363636364,
             "openingFixtures": 0.7272727272727273,
             "minutesSecurity": 0.9626900584795322
           },
-          "composite": 0.8451603893182841,
+          "composite": 0.8459471026049973,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3377,7 +3393,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 8.1,
-          "ownership": 37,
+          "ownership": 37.2,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 27,
@@ -3385,11 +3401,11 @@
           "primaryPpgRaw": 4.738837405223252,
           "primaryPpgShrunk": 4.738837405223252,
           "components": {
-            "provenOutput": 0.7307692307692307,
+            "provenOutput": 0.7348484848484849,
             "openingFixtures": 0.840909090909091,
             "minutesSecurity": 0.7460116959064327
           },
-          "composite": 0.7723666748456223,
+          "composite": 0.7742023391812866,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3402,7 +3418,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 6.9,
-          "ownership": 17.1,
+          "ownership": 16.9,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 36,
@@ -3410,11 +3426,11 @@
           "primaryPpgRaw": 4.455445544554456,
           "primaryPpgShrunk": 4.455445544554456,
           "components": {
-            "provenOutput": 0.6384615384615384,
+            "provenOutput": 0.6363636363636364,
             "openingFixtures": 0.840909090909091,
             "minutesSecurity": 0.8313099415204679
           },
-          "composite": 0.7478878624299677,
+          "composite": 0.7469438064859119,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3427,7 +3443,7 @@
           "position": "FWD",
           "team": "MCI",
           "price": 15.9,
-          "ownership": 78.6,
+          "ownership": 78.7,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 34,
@@ -3435,11 +3451,11 @@
           "primaryPpgRaw": 7.2841178462580425,
           "primaryPpgShrunk": 7.2841178462580425,
           "components": {
-            "provenOutput": 0.96,
+            "provenOutput": 0.9565217391304348,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.8035730994152046
           },
-          "composite": 0.8949873471557683,
+          "composite": 0.893422129764464,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3451,8 +3467,8 @@
           "name": "Calvert-Lewin",
           "position": "FWD",
           "team": "LEE",
-          "price": 6.4,
-          "ownership": 26.9,
+          "price": 6.5,
+          "ownership": 27.9,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3460,11 +3476,11 @@
           "primaryPpgRaw": 4.696802646085998,
           "primaryPpgShrunk": 4.696802646085998,
           "components": {
-            "provenOutput": 0.6,
+            "provenOutput": 0.5652173913043478,
             "openingFixtures": 0.3863636363636365,
             "minutesSecurity": 0.9182456140350878
           },
-          "composite": 0.5888763955342904,
+          "composite": 0.5732242216212469,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3512,11 +3528,11 @@
           "primaryPpgRaw": 3.7996219281663515,
           "primaryPpgShrunk": 3.7996219281663515,
           "components": {
-            "provenOutput": 0.5263157894736842,
+            "provenOutput": 0.5319148936170213,
             "openingFixtures": 0.7272727272727273,
             "minutesSecurity": 0.7256140350877194
           },
-          "composite": 0.6365103668261562,
+          "composite": 0.639029963690658,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3535,13 +3551,13 @@
           "primaryStarts": 4,
           "primaryMinutes": 837,
           "primaryPpgRaw": 4.086021505376344,
-          "primaryPpgShrunk": 3.992278267842823,
+          "primaryPpgShrunk": 3.989183076923077,
           "components": {
-            "provenOutput": 0.4076923076923077,
+            "provenOutput": 0.4090909090909091,
             "openingFixtures": 0.8409090909090913,
             "minutesSecurity": 0
           },
-          "composite": 0.4777797202797204,
+          "composite": 0.478409090909091,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 3,
@@ -3583,7 +3599,7 @@
       "totalCost": 89.2,
       "remainingBank": 10.8,
       "budgetCap": 100,
-      "objectiveValue": 9.58238315,
+      "objectiveValue": 9.5732729,
       "clubDistribution": {
         "EVE": 3,
         "MCI": 3,
@@ -3591,9 +3607,9 @@
         "BRE": 2,
         "IPS": 1,
         "ARS": 2,
+        "LEE": 1,
         "LIV": 1,
-        "MUN": 1,
-        "LEE": 1
+        "MUN": 1
       },
       "clubsAtCap": [
         "EVE",
@@ -3640,11 +3656,11 @@
           "primaryPpgRaw": 4.594594594594595,
           "primaryPpgShrunk": 4.594594594594595,
           "components": {
-            "provenOutput": 0.7684210526315789,
+            "provenOutput": 0.776595744680851,
             "openingFixtures": 1,
             "minutesSecurity": 0.9894736842105263
           },
-          "composite": 0.8936842105263157,
+          "composite": 0.8973628219484882,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3665,11 +3681,11 @@
           "primaryPpgRaw": 5.448354143019296,
           "primaryPpgShrunk": 5.448354143019296,
           "components": {
-            "provenOutput": 0.9473684210526315,
+            "provenOutput": 0.9468085106382979,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.7727543859649123
           },
-          "composite": 0.883139393939394,
+          "composite": 0.8828874342529438,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3690,11 +3706,11 @@
           "primaryPpgRaw": 5.114285714285714,
           "primaryPpgShrunk": 5.114285714285714,
           "components": {
-            "provenOutput": 0.9157894736842105,
+            "provenOutput": 0.9148936170212766,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.8231578947368421
           },
-          "composite": 0.8790095693779906,
+          "composite": 0.8786064338796703,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3715,11 +3731,11 @@
           "primaryPpgRaw": 5.1,
           "primaryPpgShrunk": 5.1,
           "components": {
-            "provenOutput": 0.9052631578947369,
+            "provenOutput": 0.9042553191489362,
             "openingFixtures": 0.7272727272727273,
             "minutesSecurity": 0.8807017543859649
           },
-          "composite": 0.838054226475279,
+          "composite": 0.8376006990396689,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3740,11 +3756,11 @@
           "primaryPpgRaw": 5.469004893964111,
           "primaryPpgShrunk": 5.469004893964111,
           "components": {
-            "provenOutput": 0.9578947368421052,
+            "provenOutput": 0.9574468085106383,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.753766081871345
           },
-          "composite": 0.7965785752259437,
+          "composite": 0.7963770074767836,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3757,7 +3773,7 @@
           "position": "MID",
           "team": "EVE",
           "price": 6.7,
-          "ownership": 6.9,
+          "ownership": 6.8,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3765,11 +3781,11 @@
           "primaryPpgRaw": 5.169265880562952,
           "primaryPpgShrunk": 5.169265880562952,
           "components": {
-            "provenOutput": 0.8,
+            "provenOutput": 0.803030303030303,
             "openingFixtures": 1,
             "minutesSecurity": 0.9074853801169591
           },
-          "composite": 0.8914970760233918,
+          "composite": 0.8928607123870281,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3790,11 +3806,11 @@
           "primaryPpgRaw": 5.68125,
           "primaryPpgShrunk": 5.68125,
           "components": {
-            "provenOutput": 0.9307692307692308,
+            "provenOutput": 0.9318181818181818,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.8281286549707602
           },
-          "composite": 0.8867446121130332,
+          "composite": 0.8872166400850612,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3807,7 +3823,7 @@
           "position": "MID",
           "team": "BRE",
           "price": 6.3,
-          "ownership": 3.1,
+          "ownership": 3.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 25,
@@ -3815,11 +3831,11 @@
           "primaryPpgRaw": 5.3896961690885075,
           "primaryPpgShrunk": 5.3896961690885075,
           "components": {
-            "provenOutput": 0.8615384615384616,
+            "provenOutput": 0.8636363636363636,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.8656140350877193
           },
-          "composite": 0.775587841982579,
+          "composite": 0.7765318979266349,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3840,11 +3856,11 @@
           "primaryPpgRaw": 5.051020408163265,
           "primaryPpgShrunk": 5.051020408163265,
           "components": {
-            "provenOutput": 0.8,
+            "provenOutput": 0.782608695652174,
             "openingFixtures": 0.8409090909090913,
             "minutesSecurity": 0.8063157894736842
           },
-          "composite": 0.8155813397129189,
+          "composite": 0.807755252756397,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3865,11 +3881,11 @@
           "primaryPpgRaw": 5.196211096075778,
           "primaryPpgShrunk": 5.196211096075778,
           "components": {
-            "provenOutput": 0.84,
+            "provenOutput": 0.8260869565217391,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.7304035087719297
           },
-          "composite": 0.7388534290271133,
+          "composite": 0.7325925594618958,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3917,11 +3933,11 @@
           "primaryPpgRaw": 5.9375,
           "primaryPpgShrunk": 5.9375,
           "components": {
-            "provenOutput": 0.9538461538461539,
+            "provenOutput": 0.9545454545454546,
             "openingFixtures": 0.7045454545454547,
             "minutesSecurity": 0.525657894736842
           },
-          "composite": 0.7809532572690467,
+          "composite": 0.7812679425837321,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3934,7 +3950,7 @@
           "position": "MID",
           "team": "BRE",
           "price": 5.7,
-          "ownership": 4,
+          "ownership": 4.2,
           "role": "bench",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 22,
@@ -3942,11 +3958,11 @@
           "primaryPpgRaw": 5.280612244897959,
           "primaryPpgShrunk": 5.280612244897959,
           "components": {
-            "provenOutput": 0.8384615384615385,
+            "provenOutput": 0.8409090909090909,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.8292397660818713
           },
-          "composite": 0.7579283727967939,
+          "composite": 0.7590297713981925,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3967,11 +3983,11 @@
           "primaryPpgRaw": 6.169014084507042,
           "primaryPpgShrunk": 6.169014084507042,
           "components": {
-            "provenOutput": 0.92,
+            "provenOutput": 0.9130434782608695,
             "openingFixtures": 0.3863636363636365,
             "minutesSecurity": 0.4245614035087719
           },
-          "composite": 0.6341395534290272,
+          "composite": 0.6310091186464184,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -3988,16 +4004,17 @@
       "totalCost": 92,
       "remainingBank": 8,
       "budgetCap": 92,
-      "objectiveValue": 9.71117428,
+      "objectiveValue": 9.70301595,
       "clubDistribution": {
         "EVE": 3,
-        "NFO": 2,
         "IPS": 1,
-        "MUN": 2,
+        "MUN": 1,
         "MCI": 3,
+        "NFO": 2,
         "ARS": 1,
         "TOT": 1,
         "BRE": 1,
+        "FUL": 1,
         "LEE": 1
       },
       "clubsAtCap": [
@@ -4045,11 +4062,11 @@
           "primaryPpgRaw": 5.448354143019296,
           "primaryPpgShrunk": 5.448354143019296,
           "components": {
-            "provenOutput": 0.9473684210526315,
+            "provenOutput": 0.9468085106382979,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.7727543859649123
           },
-          "composite": 0.883139393939394,
+          "composite": 0.8828874342529438,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4070,11 +4087,11 @@
           "primaryPpgRaw": 5.114285714285714,
           "primaryPpgShrunk": 5.114285714285714,
           "components": {
-            "provenOutput": 0.9157894736842105,
+            "provenOutput": 0.9148936170212766,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.8231578947368421
           },
-          "composite": 0.8790095693779906,
+          "composite": 0.8786064338796703,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4095,11 +4112,11 @@
           "primaryPpgRaw": 4.55564142194745,
           "primaryPpgShrunk": 4.55564142194745,
           "components": {
-            "provenOutput": 0.7578947368421053,
+            "provenOutput": 0.7659574468085106,
             "openingFixtures": 1,
             "minutesSecurity": 0.9026900584795321
           },
-          "composite": 0.8715906432748538,
+          "composite": 0.8752188627597363,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4120,11 +4137,11 @@
           "primaryPpgRaw": 5.1,
           "primaryPpgShrunk": 5.1,
           "components": {
-            "provenOutput": 0.9052631578947369,
+            "provenOutput": 0.9042553191489362,
             "openingFixtures": 0.7272727272727273,
             "minutesSecurity": 0.8807017543859649
           },
-          "composite": 0.838054226475279,
+          "composite": 0.8376006990396689,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4137,7 +4154,7 @@
           "position": "MID",
           "team": "EVE",
           "price": 6.7,
-          "ownership": 6.9,
+          "ownership": 6.8,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -4145,11 +4162,11 @@
           "primaryPpgRaw": 5.169265880562952,
           "primaryPpgShrunk": 5.169265880562952,
           "components": {
-            "provenOutput": 0.8,
+            "provenOutput": 0.803030303030303,
             "openingFixtures": 1,
             "minutesSecurity": 0.9074853801169591
           },
-          "composite": 0.8914970760233918,
+          "composite": 0.8928607123870281,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4161,8 +4178,8 @@
           "name": "Cherki",
           "position": "MID",
           "team": "MCI",
-          "price": 7.5,
-          "ownership": 18.5,
+          "price": 7.4,
+          "ownership": 18.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 19,
@@ -4170,11 +4187,11 @@
           "primaryPpgRaw": 6.856659142212189,
           "primaryPpgShrunk": 6.856659142212189,
           "components": {
-            "provenOutput": 0.9923076923076923,
+            "provenOutput": 0.9924242424242424,
             "openingFixtures": 0.8636363636363639,
             "minutesSecurity": 0.6606637426900585
           },
-          "composite": 0.8809439373492006,
+          "composite": 0.8809963849016482,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4187,7 +4204,7 @@
           "position": "MID",
           "team": "MUN",
           "price": 11.7,
-          "ownership": 19.7,
+          "ownership": 19.8,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 35,
@@ -4212,7 +4229,7 @@
           "position": "MID",
           "team": "NFO",
           "price": 8,
-          "ownership": 15.8,
+          "ownership": 15.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 35,
@@ -4220,11 +4237,11 @@
           "primaryPpgRaw": 5.4563044179297,
           "primaryPpgShrunk": 5.4563044179297,
           "components": {
-            "provenOutput": 0.8846153846153846,
+            "provenOutput": 0.8863636363636364,
             "openingFixtures": 0.7272727272727273,
             "minutesSecurity": 0.9626900584795322
           },
-          "composite": 0.8451603893182841,
+          "composite": 0.8459471026049973,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4245,11 +4262,11 @@
           "primaryPpgRaw": 5.051020408163265,
           "primaryPpgShrunk": 5.051020408163265,
           "components": {
-            "provenOutput": 0.8,
+            "provenOutput": 0.782608695652174,
             "openingFixtures": 0.8409090909090913,
             "minutesSecurity": 0.8063157894736842
           },
-          "composite": 0.8155813397129189,
+          "composite": 0.807755252756397,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4270,11 +4287,11 @@
           "primaryPpgRaw": 5.196211096075778,
           "primaryPpgShrunk": 5.196211096075778,
           "components": {
-            "provenOutput": 0.84,
+            "provenOutput": 0.8260869565217391,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.7304035087719297
           },
-          "composite": 0.7388534290271133,
+          "composite": 0.7325925594618958,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4308,29 +4325,29 @@
           "why": "35 starts, 2.7 pts/90 last season"
         },
         {
-          "fplId": 422,
-          "fplCode": 230001,
-          "name": "Mazraoui",
+          "fplId": 256,
+          "fplCode": 167074,
+          "name": "Tete",
           "position": "DEF",
-          "team": "MUN",
-          "price": 4.3,
-          "ownership": 0.3,
+          "team": "FUL",
+          "price": 4.4,
+          "ownership": 0.2,
           "role": "bench",
           "primarySeasonLabel": "2025/26",
-          "primaryStarts": 11,
-          "primaryMinutes": 977,
-          "primaryPpgRaw": 4.882292732855681,
-          "primaryPpgShrunk": 4.882292732855681,
+          "primaryStarts": 21,
+          "primaryMinutes": 1791,
+          "primaryPpgRaw": 4.0703517587939695,
+          "primaryPpgShrunk": 4.0703517587939695,
           "components": {
-            "provenOutput": 0.8842105263157894,
-            "openingFixtures": 0.7045454545454547,
-            "minutesSecurity": 0.37762865497076026
+            "provenOutput": 0.6063829787234043,
+            "openingFixtures": 0.8636363636363639,
+            "minutesSecurity": 0.8094736842105263
           },
-          "composite": 0.7200113769271664,
-          "euRotation": "UCL",
+          "composite": 0.7370398045403646,
+          "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "11 starts, 4.9 pts/90 last season, 11 starts is a small sample so we have rated him cautiously, midweek Champions League fixtures may cost him minutes"
+          "why": "21 starts, 4.1 pts/90 last season, one of the best opening runs"
         },
         {
           "fplId": 96,
@@ -4347,11 +4364,11 @@
           "primaryPpgRaw": 4.970674486803519,
           "primaryPpgShrunk": 4.970674486803519,
           "components": {
-            "provenOutput": 0.7692307692307693,
+            "provenOutput": 0.7651515151515151,
             "openingFixtures": 0.6136363636363639,
             "minutesSecurity": 0.8392982456140351
           },
-          "composite": 0.7287862225493806,
+          "composite": 0.7269505582137161,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4372,11 +4389,11 @@
           "primaryPpgRaw": 6.169014084507042,
           "primaryPpgShrunk": 6.169014084507042,
           "components": {
-            "provenOutput": 0.92,
+            "provenOutput": 0.9130434782608695,
             "openingFixtures": 0.3863636363636365,
             "minutesSecurity": 0.4245614035087719
           },
-          "composite": 0.6341395534290272,
+          "composite": 0.6310091186464184,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -4471,7 +4488,7 @@
     {
       "name": "Hill",
       "team": "BOU",
-      "reason": "Composite 0.55 below quality floor 0.55"
+      "reason": "Ownership 13.2% falls in the gap between Balanced (≥15%) and Differentials (≤12%)"
     },
     {
       "name": "Rice",
@@ -4484,6 +4501,6 @@
       "reason": "Displaced by higher-composite alternative at same position under club-cap + budget constraints"
     }
   ],
-  "_fetchedAt": "2026-12-20T09:37:36Z",
+  "_fetchedAt": "2026-12-21T10:58:46Z",
   "_source": "prefetch-draft-builder-squads.yml"
 }
