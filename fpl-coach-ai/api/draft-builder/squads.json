@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:35:19.242Z",
+  "generatedAt": "2026-12-23T07:17:09.512Z",
   "poolSize": 472,
   "scoredPool": [
     {
@@ -2370,25 +2370,25 @@
       "description": "Built for a Wildcard now, not for GW1: points per 90 this season (anchored to last season so five hot games don't outweigh a proven record), the fixtures from GW17–GW22 (home games weighted up), and how reliably each player has started. Anyone FPL flags as injured, suspended or under 75% to play is left out. Spends the full £100m.",
       "rules": "£100m, max 3 per club. Picks maximise expected points: this-season pts/90 blended with last season's (equal weight after five full games, this season taking over as minutes build) × fixture factor for GW17–GW22 × share of minutes played. Starters need 3+ starts this season and composite ≥ 0.55. No ownership filter.",
       "feasible": true,
-      "totalCost": 99.6,
-      "remainingBank": 0.4,
+      "totalCost": 99.8,
+      "remainingBank": 0.2,
       "budgetCap": 100,
-      "objectiveValue": 59.93793101,
+      "objectiveValue": 58.93195747,
       "clubDistribution": {
         "BHA": 3,
         "ARS": 1,
-        "LIV": 1,
-        "EVE": 1,
-        "LEE": 2,
-        "MCI": 1,
+        "BOU": 1,
         "CHE": 2,
+        "MCI": 1,
         "NEW": 1,
-        "TOT": 1,
         "BRE": 1,
-        "NFO": 1
+        "LEE": 3,
+        "EVE": 1,
+        "TOT": 1
       },
       "clubsAtCap": [
-        "BHA"
+        "BHA",
+        "LEE"
       ],
       "starters": [
         {
@@ -2398,7 +2398,7 @@
           "position": "GKP",
           "team": "BHA",
           "price": 5,
-          "ownership": 28.5,
+          "ownership": 28.6,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2423,7 +2423,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 8.3,
-          "ownership": 30.6,
+          "ownership": 30.8,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2442,13 +2442,38 @@
           "why": "16 starts, 5.3 pts/90 this season, one of the best runs of fixtures coming up, 31% owned across the game, midweek Champions League fixtures may cost him minutes"
         },
         {
+          "fplId": 60,
+          "fplCode": 463981,
+          "name": "Hill",
+          "position": "DEF",
+          "team": "BOU",
+          "price": 6,
+          "ownership": 13.3,
+          "role": "start",
+          "primarySeasonLabel": "2026/27",
+          "primaryStarts": 16,
+          "primaryMinutes": 1440,
+          "primaryPpgRaw": 5.125,
+          "primaryPpgShrunk": 5.026142902451181,
+          "components": {
+            "provenOutput": 0.923728813559322,
+            "openingFixtures": 0.6000000000000001,
+            "minutesSecurity": 0.9
+          },
+          "composite": 0.805677966101695,
+          "euRotation": "UEL",
+          "isFirstChoiceGkp": false,
+          "dataTier": 1,
+          "why": "16 starts, 5.1 pts/90 this season, midweek Europa League fixtures may cost him minutes"
+        },
+        {
           "fplId": 115,
           "fplCode": 465730,
           "name": "De Cuyper",
           "position": "DEF",
           "team": "BHA",
           "price": 5.8,
-          "ownership": 54.8,
+          "ownership": 55,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2458,38 +2483,13 @@
           "components": {
             "provenOutput": 1,
             "openingFixtures": 0.4666666666666666,
-            "minutesSecurity": 0.9398666666666667
+            "minutesSecurity": 0.91675
           },
-          "composite": 0.8013066666666666,
+          "composite": 0.7966833333333333,
           "euRotation": "UECL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
           "why": "16 starts, 7.2 pts/90 this season, 55% owned across the game"
-        },
-        {
-          "fplId": 330,
-          "fplCode": 226182,
-          "name": "Bogle",
-          "position": "DEF",
-          "team": "LEE",
-          "price": 4.9,
-          "ownership": 12.3,
-          "role": "start",
-          "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1255,
-          "primaryPpgRaw": 5.8804780876494025,
-          "primaryPpgShrunk": 5.144314050540607,
-          "components": {
-            "provenOutput": 0.9322033898305084,
-            "openingFixtures": 0.266666666666667,
-            "minutesSecurity": 0.9718518518518519
-          },
-          "composite": 0.7071952291274327,
-          "euRotation": null,
-          "isFirstChoiceGkp": false,
-          "dataTier": 1,
-          "why": "15 starts, 5.9 pts/90 this season"
         },
         {
           "fplId": 156,
@@ -2498,7 +2498,7 @@
           "position": "MID",
           "team": "CHE",
           "price": 6.6,
-          "ownership": 5.3,
+          "ownership": 5.4,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 14,
@@ -2508,38 +2508,13 @@
           "components": {
             "provenOutput": 0.7960526315789473,
             "openingFixtures": 0.9333333333333336,
-            "minutesSecurity": 0.9173333333333333
+            "minutesSecurity": 0.8600000000000001
           },
-          "composite": 0.8683570175438597,
+          "composite": 0.8568903508771931,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
           "why": "14 starts, 5.4 pts/90 this season, one of the best runs of fixtures coming up"
-        },
-        {
-          "fplId": 366,
-          "fplCode": 494595,
-          "name": "Wirtz",
-          "position": "MID",
-          "team": "LIV",
-          "price": 8.1,
-          "ownership": 37.2,
-          "role": "start",
-          "primarySeasonLabel": "2026/27",
-          "primaryStarts": 16,
-          "primaryMinutes": 1321,
-          "primaryPpgRaw": 5.995457986373959,
-          "primaryPpgShrunk": 5.676158572755767,
-          "components": {
-            "provenOutput": 0.9078947368421053,
-            "openingFixtures": 0.8,
-            "minutesSecurity": 0.8426962962962963
-          },
-          "composite": 0.8570918908382067,
-          "euRotation": "UCL",
-          "isFirstChoiceGkp": false,
-          "dataTier": 1,
-          "why": "16 starts, 6.0 pts/90 this season, 37% owned across the game, midweek Champions League fixtures may cost him minutes"
         },
         {
           "fplId": 40,
@@ -2558,9 +2533,9 @@
           "components": {
             "provenOutput": 0.6973684210526315,
             "openingFixtures": 0.9333333333333336,
-            "minutesSecurity": 1
+            "minutesSecurity": 0.9944444444444445
           },
-          "composite": 0.840482456140351,
+          "composite": 0.8393713450292398,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2573,7 +2548,7 @@
           "position": "MID",
           "team": "BHA",
           "price": 6.4,
-          "ownership": 49.8,
+          "ownership": 49.9,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2583,13 +2558,38 @@
           "components": {
             "provenOutput": 0.9210526315789473,
             "openingFixtures": 0.4666666666666666,
-            "minutesSecurity": 0.95
+            "minutesSecurity": 0.9447222222222222
           },
-          "composite": 0.7678070175438596,
+          "composite": 0.7667514619883041,
           "euRotation": "UECL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
           "why": "16 starts, 6.3 pts/90 this season, 50% owned across the game"
+        },
+        {
+          "fplId": 86,
+          "fplCode": 249231,
+          "name": "Lewis-Potter",
+          "position": "MID",
+          "team": "BRE",
+          "price": 5.7,
+          "ownership": 4.3,
+          "role": "start",
+          "primarySeasonLabel": "2026/27",
+          "primaryStarts": 16,
+          "primaryMinutes": 1217,
+          "primaryPpgRaw": 5.3985209531635165,
+          "primaryPpgShrunk": 5.366691967728903,
+          "components": {
+            "provenOutput": 0.8552631578947368,
+            "openingFixtures": 0.39999999999999986,
+            "minutesSecurity": 0.9380555555555555
+          },
+          "composite": 0.7124795321637427,
+          "euRotation": null,
+          "isFirstChoiceGkp": false,
+          "dataTier": 1,
+          "why": "16 starts, 5.4 pts/90 this season"
         },
         {
           "fplId": 453,
@@ -2597,8 +2597,8 @@
           "name": "Barnes",
           "position": "MID",
           "team": "NEW",
-          "price": 6.5,
-          "ownership": 24.4,
+          "price": 6.6,
+          "ownership": 24.7,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2608,9 +2608,9 @@
           "components": {
             "provenOutput": 0.9276315789473685,
             "openingFixtures": 0.1666666666666664,
-            "minutesSecurity": 1
+            "minutesSecurity": 0.9919444444444444
           },
-          "composite": 0.6757675438596491,
+          "composite": 0.6741564327485379,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
@@ -2633,38 +2633,38 @@
           "components": {
             "provenOutput": 1,
             "openingFixtures": 0.26666666666666666,
-            "minutesSecurity": 0.85
+            "minutesSecurity": 0.8474027777777777
           },
-          "composite": 0.7133333333333334,
+          "composite": 0.7128138888888889,
           "euRotation": "UCL",
           "isFirstChoiceGkp": false,
           "dataTier": 1,
           "why": "16 starts, 7.2 pts/90 this season, 79% owned across the game, midweek Champions League fixtures may cost him minutes"
         },
         {
-          "fplId": 249,
-          "fplCode": 586309,
-          "name": "Barry",
+          "fplId": 346,
+          "fplCode": 177815,
+          "name": "Calvert-Lewin",
           "position": "FWD",
-          "team": "EVE",
-          "price": 5.7,
-          "ownership": 11.3,
+          "team": "LEE",
+          "price": 6.5,
+          "ownership": 28.9,
           "role": "start",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
-          "primaryMinutes": 1332,
-          "primaryPpgRaw": 5.135135135135135,
-          "primaryPpgShrunk": 4.9759449074517565,
+          "primaryMinutes": 1389,
+          "primaryPpgRaw": 5.377969762419006,
+          "primaryPpgShrunk": 5.21128939137504,
           "components": {
-            "provenOutput": 0.6206896551724138,
-            "openingFixtures": 0.5333333333333333,
-            "minutesSecurity": 0.9946666666666667
+            "provenOutput": 0.7586206896551724,
+            "openingFixtures": 0.266666666666667,
+            "minutesSecurity": 0.9858333333333333
           },
-          "composite": 0.6649103448275862,
+          "composite": 0.6318793103448277,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "16 starts, 5.1 pts/90 this season"
+          "why": "16 starts, 5.4 pts/90 this season"
         }
       ],
       "bench": [
@@ -2694,13 +2694,38 @@
           "why": "no starts yet this season"
         },
         {
+          "fplId": 330,
+          "fplCode": 226182,
+          "name": "Bogle",
+          "position": "DEF",
+          "team": "LEE",
+          "price": 4.9,
+          "ownership": 12.3,
+          "role": "bench",
+          "primarySeasonLabel": "2026/27",
+          "primaryStarts": 15,
+          "primaryMinutes": 1255,
+          "primaryPpgRaw": 5.8804780876494025,
+          "primaryPpgShrunk": 5.144314050540607,
+          "components": {
+            "provenOutput": 0.9322033898305084,
+            "openingFixtures": 0.266666666666667,
+            "minutesSecurity": 0.9111111111111112
+          },
+          "composite": 0.6950470809792846,
+          "euRotation": null,
+          "isFirstChoiceGkp": false,
+          "dataTier": 1,
+          "why": "15 starts, 5.9 pts/90 this season"
+        },
+        {
           "fplId": 332,
           "fplCode": 220627,
           "name": "Justin",
           "position": "DEF",
           "team": "LEE",
           "price": 4.6,
-          "ownership": 3.1,
+          "ownership": 3.2,
           "role": "bench",
           "primarySeasonLabel": "2026/27",
           "primaryStarts": 16,
@@ -2710,63 +2735,38 @@
           "components": {
             "provenOutput": 0.8898305084745762,
             "openingFixtures": 0.266666666666667,
-            "minutesSecurity": 0.9946666666666667
+            "minutesSecurity": 0.97
           },
-          "composite": 0.6926903954802262,
+          "composite": 0.6877570621468927,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
           "why": "16 starts, 5.0 pts/90 this season"
         },
         {
-          "fplId": 87,
-          "fplCode": 191866,
-          "name": "Ajer",
-          "position": "DEF",
-          "team": "BRE",
-          "price": 4.7,
-          "ownership": 6.3,
-          "role": "bench",
-          "primarySeasonLabel": "2026/27",
-          "primaryStarts": 15,
-          "primaryMinutes": 1350,
-          "primaryPpgRaw": 4.533333333333333,
-          "primaryPpgShrunk": 4.347368421052631,
-          "components": {
-            "provenOutput": 0.7796610169491526,
-            "openingFixtures": 0.39999999999999986,
-            "minutesSecurity": 1
-          },
-          "composite": 0.6908474576271186,
-          "euRotation": null,
-          "isFirstChoiceGkp": false,
-          "dataTier": 1,
-          "why": "15 starts, 4.5 pts/90 this season"
-        },
-        {
-          "fplId": 167,
-          "fplCode": 463034,
-          "name": "Delap",
+          "fplId": 249,
+          "fplCode": 586309,
+          "name": "Barry",
           "position": "FWD",
-          "team": "NFO",
-          "price": 5.3,
-          "ownership": 1.8,
+          "team": "EVE",
+          "price": 5.7,
+          "ownership": 11.4,
           "role": "bench",
           "primarySeasonLabel": "2026/27",
-          "primaryStarts": 13,
-          "primaryMinutes": 1060,
-          "primaryPpgRaw": 4.669811320754717,
-          "primaryPpgShrunk": 4.383414598646387,
+          "primaryStarts": 16,
+          "primaryMinutes": 1332,
+          "primaryPpgRaw": 5.135135135135135,
+          "primaryPpgShrunk": 4.9759449074517565,
           "components": {
-            "provenOutput": 0.20689655172413793,
-            "openingFixtures": 0.3333333333333334,
-            "minutesSecurity": 0.8340740740740742
+            "provenOutput": 0.6206896551724138,
+            "openingFixtures": 0.5333333333333333,
+            "minutesSecurity": 0.97
           },
-          "composite": 0.37658492975734364,
+          "composite": 0.6599770114942529,
           "euRotation": null,
           "isFirstChoiceGkp": false,
           "dataTier": 1,
-          "why": "13 starts, 4.7 pts/90 this season"
+          "why": "16 starts, 5.1 pts/90 this season"
         }
       ]
     },
@@ -2779,19 +2779,19 @@
       "totalCost": 100,
       "remainingBank": 0,
       "budgetCap": 100,
-      "objectiveValue": 4.26131136,
+      "objectiveValue": 4.27821082,
       "clubDistribution": {
         "MCI": 1,
         "BHA": 1,
-        "CHE": 2,
         "ARS": 3,
+        "CHE": 2,
         "NEW": 1,
-        "LIV": 1,
         "LEE": 1,
         "TOT": 2,
+        "LIV": 1,
         "CRY": 1,
-        "HUL": 1,
-        "NFO": 1
+        "FUL": 1,
+        "HUL": 1
       },
       "clubsAtCap": [
         "ARS"
@@ -2829,7 +2829,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 8.3,
-          "ownership": 30.6,
+          "ownership": 30.8,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -2854,7 +2854,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 5.5,
-          "ownership": 38.9,
+          "ownership": 38.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 22,
@@ -2879,7 +2879,7 @@
           "position": "DEF",
           "team": "BHA",
           "price": 5.8,
-          "ownership": 54.8,
+          "ownership": 55,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 17,
@@ -2904,7 +2904,7 @@
           "position": "DEF",
           "team": "TOT",
           "price": 5.2,
-          "ownership": 20.2,
+          "ownership": 20.1,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 36,
@@ -2929,7 +2929,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 8.1,
-          "ownership": 37.2,
+          "ownership": 37.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 27,
@@ -2953,8 +2953,8 @@
           "name": "Barnes",
           "position": "MID",
           "team": "NEW",
-          "price": 6.5,
-          "ownership": 24.4,
+          "price": 6.6,
+          "ownership": 24.7,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 19,
@@ -3029,7 +3029,7 @@
           "position": "FWD",
           "team": "CHE",
           "price": 7.5,
-          "ownership": 23.4,
+          "ownership": 24.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 31,
@@ -3054,7 +3054,7 @@
           "position": "FWD",
           "team": "LEE",
           "price": 6.5,
-          "ownership": 28.5,
+          "ownership": 28.9,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3125,31 +3125,6 @@
           "why": "no Premier League starts to price him on"
         },
         {
-          "fplId": 489,
-          "fplCode": 204968,
-          "name": "Yates",
-          "position": "MID",
-          "team": "NFO",
-          "price": 4.3,
-          "ownership": 1,
-          "role": "bench",
-          "primarySeasonLabel": "2025/26",
-          "primaryStarts": 2,
-          "primaryMinutes": 602,
-          "primaryPpgRaw": 4.485049833887043,
-          "primaryPpgShrunk": 3.868461994301994,
-          "components": {
-            "provenOutput": 0.3384615384615385,
-            "openingFixtures": 0.7272727272727273,
-            "minutesSecurity": 0.1304093567251462
-          },
-          "composite": 0.4329350181981761,
-          "euRotation": null,
-          "isFirstChoiceGkp": false,
-          "dataTier": 1,
-          "why": "2 starts, 4.5 pts/90 last season, 2 starts is a small sample so we have rated him cautiously"
-        },
-        {
           "fplId": 212,
           "fplCode": 108413,
           "name": "Hughes",
@@ -3173,6 +3148,31 @@
           "isFirstChoiceGkp": false,
           "dataTier": 1,
           "why": "19 starts, 2.6 pts/90 last season"
+        },
+        {
+          "fplId": 270,
+          "fplCode": 153366,
+          "name": "Reed",
+          "position": "MID",
+          "team": "FUL",
+          "price": 4.2,
+          "ownership": 0.9,
+          "role": "bench",
+          "primarySeasonLabel": "2025/26",
+          "primaryStarts": 1,
+          "primaryMinutes": 89,
+          "primaryPpgRaw": 15.168539325842696,
+          "primaryPpgShrunk": 3.4846163532763534,
+          "components": {
+            "provenOutput": 0.15384615384615385,
+            "openingFixtures": 0.8636363636363639,
+            "minutesSecurity": 0.0404093567251462
+          },
+          "composite": 0.3795853678485258,
+          "euRotation": null,
+          "isFirstChoiceGkp": false,
+          "dataTier": 3,
+          "why": "1 starts, 15.2 pts/90 last season, one of the best opening runs, 1 starts is a small sample so we have rated him cautiously"
         }
       ]
     },
@@ -3234,7 +3234,7 @@
           "position": "DEF",
           "team": "MCI",
           "price": 5.5,
-          "ownership": 17.6,
+          "ownership": 17.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 16,
@@ -3259,7 +3259,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 8.3,
-          "ownership": 30.6,
+          "ownership": 30.8,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3284,7 +3284,7 @@
           "position": "DEF",
           "team": "ARS",
           "price": 5.5,
-          "ownership": 38.9,
+          "ownership": 38.5,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 22,
@@ -3309,7 +3309,7 @@
           "position": "MID",
           "team": "MCI",
           "price": 7.4,
-          "ownership": 18.2,
+          "ownership": 18.1,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 19,
@@ -3334,7 +3334,7 @@
           "position": "MID",
           "team": "MUN",
           "price": 11.7,
-          "ownership": 20.1,
+          "ownership": 20.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 35,
@@ -3359,7 +3359,7 @@
           "position": "MID",
           "team": "NFO",
           "price": 8,
-          "ownership": 15.3,
+          "ownership": 15.1,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 35,
@@ -3384,7 +3384,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 8.1,
-          "ownership": 37.2,
+          "ownership": 37.3,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 27,
@@ -3409,7 +3409,7 @@
           "position": "MID",
           "team": "LIV",
           "price": 6.9,
-          "ownership": 16.8,
+          "ownership": 16.6,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 36,
@@ -3434,7 +3434,7 @@
           "position": "FWD",
           "team": "CHE",
           "price": 7.5,
-          "ownership": 23.4,
+          "ownership": 24.4,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 31,
@@ -3459,7 +3459,7 @@
           "position": "FWD",
           "team": "LEE",
           "price": 6.5,
-          "ownership": 28.5,
+          "ownership": 28.9,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 30,
@@ -3587,8 +3587,8 @@
       "description": "Every player (starter and bench) is a lower-owned pick with strong minutes security. Naturally banks around £7m — under the ownership cap, the eligible pool has no better use for the extra spend.",
       "rules": "All-15 ownership ≤ 12%. Starters also need minutes security ≥ 0.65 AND composite ≥ 0.55. Bank is whatever the LP holds under those filters — no forced minimum spend.",
       "feasible": true,
-      "totalCost": 89.2,
-      "remainingBank": 10.8,
+      "totalCost": 89.3,
+      "remainingBank": 10.7,
       "budgetCap": 100,
       "objectiveValue": 9.53793222,
       "clubDistribution": {
@@ -3598,9 +3598,9 @@
         "ARS": 2,
         "BRE": 2,
         "IPS": 1,
+        "LIV": 1,
         "LEE": 1,
-        "MUN": 1,
-        "LIV": 1
+        "MUN": 1
       },
       "clubsAtCap": [
         "EVE",
@@ -3813,8 +3813,8 @@
           "name": "O.Dango",
           "position": "MID",
           "team": "BRE",
-          "price": 6.3,
-          "ownership": 3.8,
+          "price": 6.4,
+          "ownership": 4.2,
           "role": "start",
           "primarySeasonLabel": "2025/26",
           "primaryStarts": 25,
@@ -4477,11 +4477,6 @@
       "reason": "Displaced by higher-composite alternative at same position under club-cap + budget constraints"
     },
     {
-      "name": "Hill",
-      "team": "BOU",
-      "reason": "Ownership 13.3% falls in the gap between Balanced (≥15%) and Differentials (≤12%)"
-    },
-    {
       "name": "Rice",
       "team": "ARS",
       "reason": "Displaced by higher-composite alternative at same position under club-cap + budget constraints"
@@ -4492,6 +4487,6 @@
       "reason": "Displaced by higher-composite alternative at same position under club-cap + budget constraints"
     }
   ],
-  "_fetchedAt": "2026-12-22T10:36:09Z",
+  "_fetchedAt": "2026-12-23T10:37:14Z",
   "_source": "prefetch-draft-builder-squads.yml"
 }
