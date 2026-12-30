@@ -123,12 +123,14 @@ span.sv-store small { color:var(--gold); }
 .sv-pad button { min-width:56px; min-height:56px; border-radius:16px; border:3px solid var(--wood); background:var(--parch); color:var(--night); font:800 24px/1 "Baloo 2",sans-serif; cursor:pointer; box-shadow:0 4px 0 var(--wood); touch-action:none; -webkit-user-select:none; user-select:none; }
 .sv-pad button:active, .sv-pad button.on { transform:translateY(3px); box-shadow:0 1px 0 var(--wood); background:var(--gold); }
 .sv-pad .up { grid-column:2; grid-row:1; } .sv-pad .left { grid-column:1; grid-row:2; } .sv-pad .down { grid-column:2; grid-row:2; } .sv-pad .right { grid-column:3; grid-row:2; }
+.sv .sv-hint { text-align:center; margin:18px 0 0; font-size:16px; color:#fff; }
+.sv .sv-price { margin:10px 0 0; font-weight:800; color:var(--night-2); }
 .sv-tools { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:16px; }
 .sv-tools button { min-height:44px; padding:0 18px; border-radius:100px; border:3px solid var(--parch); background:rgba(255,255,255,.1); color:#fff; font:700 16px "Baloo 2",sans-serif; cursor:pointer; }
 .sv-tools button:hover { background:rgba(255,255,255,.22); }
 .sv-tools button[aria-pressed="true"] { background:var(--gold); color:var(--night); border-color:var(--gold-deep); }
 .sv-tools button[hidden] { display:none; }
-.sv-status { text-align:center; min-height:28px; margin:12px 0 0; font-weight:700; color:#fff; }
+.sv .sv-status { text-align:center; min-height:28px; margin:12px 0 0; font-weight:700; color:#fff; }
 .sv-stage :focus-visible, .sv-game :focus-visible { outline-color:#fff; }
 
 /* Video */

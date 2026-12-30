@@ -20,7 +20,7 @@
   var T = 0.2;        // wall thickness, in cells
   var R = 0.26;       // Rudolph's radius, in cells
   var cols, rows, cell, walls, ball, vel, goal, state, t0, elapsed, parts, freed, help;
-  var keys = {}, pad = {}, drag = null, tilt = null, tiltOn = false, tiltBase = null;
+  var keys = {}, pad = {}, nudge = null, drag = null, tilt = null, tiltOn = false, tiltBase = null;
   var IMG = {}, SRC = { rud: 'demo-rudolph.webp', santa: 'demo-santa.webp', freed: 'demo-santa-freed.webp', bub: 'demo-bubble.webp', wall: 'demo-wall.webp' };
   Object.keys(SRC).forEach(function (k) { var i = new Image(); i.onload = function () { IMG[k] = i; if (cell) { layout(); wake(); } }; i.src = '/savesanta/images/' + SRC[k]; });
   var raf = 0, last = 0, visible = true, dpr = 1, maze = null, winMs = 0;
@@ -60,7 +60,7 @@
     ball = { x: 0.5, y: rows - 0.5 };
     vel = { x: 0, y: 0 };
     goal = { x: cols - 0.5, y: 0.5 };
-    state = 'ready'; freed = 0; parts = []; elapsed = 0; t0 = 0;
+    state = 'ready'; nudge = null; freed = 0; parts = []; elapsed = 0; t0 = 0;
     layout();
     overWin.hidden = true;
     overStart.hidden = false;
@@ -139,10 +139,19 @@
   }
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
+  // one press = one clear push, even if the key or button is let go before the next frame
+  var DIR = { ArrowLeft: [-1, 0], a: [-1, 0], left: [-1, 0], ArrowRight: [1, 0], d: [1, 0], right: [1, 0], ArrowUp: [0, -1], w: [0, -1], up: [0, -1], ArrowDown: [0, 1], s: [0, 1], down: [0, 1] };
+  function push(k) { if (state !== 'won') nudge = DIR[k]; }
+
   function step(dt) {
     var inp = input();
-    if (state === 'ready' && (inp.x || inp.y)) { state = 'play'; t0 = performance.now(); overStart.hidden = true; }
+    if (state === 'ready' && (inp.x || inp.y || nudge)) { state = 'play'; t0 = performance.now(); overStart.hidden = true; }
     if (state !== 'play') { vel.x *= 0.8; vel.y *= 0.8; return; }
+    if (nudge) {
+      if (nudge[0]) vel.x = nudge[0] * Math.max(4, nudge[0] * vel.x);
+      if (nudge[1]) vel.y = nudge[1] * Math.max(4, nudge[1] * vel.y);
+      nudge = null;
+    }
     var n = 3, h = dt / n;
     for (var i = 0; i < n; i++) {
       vel.x += inp.x * 24 * h; vel.y += inp.y * 24 * h;
@@ -158,7 +167,7 @@
   }
 
   function win() {
-    state = 'won'; winMs = performance.now(); drag = null; keys = {}; pad = {};
+    state = 'won'; winMs = performance.now(); drag = null; keys = {}; pad = {}; nudge = null;
     var secs = Math.max(1, Math.round(elapsed));
     winText.textContent = 'Rudolph broke the chains in ' + secs + (secs === 1 ? ' second.' : ' seconds.');
     say('You saved Santa! ' + winText.textContent);
@@ -237,13 +246,17 @@
   root.querySelector('[data-start]').addEventListener('click', function () { enterPlay(); canvas.focus({ preventScroll: true }); });
 
   var MOVE = { ArrowLeft: 1, ArrowRight: 1, ArrowUp: 1, ArrowDown: 1, a: 1, d: 1, w: 1, s: 1 };
-  canvas.addEventListener('keydown', function (e) {
+  var padEl = root.querySelector('.sv-pad');
+  function onKeyDown(e) {
     var k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
     if (k === 'Escape') { stage.classList.remove('is-playing'); canvas.blur(); return; }
     if (!MOVE[k] || e.ctrlKey || e.metaKey || e.altKey) return;
-    e.preventDefault(); keys[k] = true; overStart.hidden = true; wake();
-  });
-  canvas.addEventListener('keyup', function (e) { var k = e.key.length === 1 ? e.key.toLowerCase() : e.key; delete keys[k]; });
+    e.preventDefault(); if (!keys[k]) push(k); keys[k] = true; overStart.hidden = true; wake();
+  }
+  function onKeyUp(e) { var k = e.key.length === 1 ? e.key.toLowerCase() : e.key; delete keys[k]; }
+  // arrow keys work from the maze and after clicking a steering button
+  [canvas, padEl].forEach(function (el) { el.addEventListener('keydown', onKeyDown); el.addEventListener('keyup', onKeyUp); });
+  padEl.addEventListener('focusout', function () { keys = {}; });
   canvas.addEventListener('blur', function () { keys = {}; });
   canvas.addEventListener('focus', function () { if (state === 'ready') say('Use the arrow keys to steer Rudolph to Santa. Press Escape to leave the maze.'); });
 
@@ -269,9 +282,10 @@
   // on-screen buttons (also fine with keyboard: Enter / Space nudge)
   root.querySelectorAll('.sv-pad button').forEach(function (b) {
     var d = b.getAttribute('data-dir');
-    function on(e) { e.preventDefault(); pad[d] = true; b.classList.add('on'); overStart.hidden = true; wake(); }
+    function on(e) { e.preventDefault(); if (!pad[d]) push(d); pad[d] = true; b.classList.add('on'); overStart.hidden = true; wake(); }
     function off() { pad[d] = false; b.classList.remove('on'); }
-    b.addEventListener('pointerdown', on); b.addEventListener('pointerup', off); b.addEventListener('pointerleave', off); b.addEventListener('pointercancel', off);
+    b.addEventListener('pointerdown', function (e) { on(e); canvas.focus({ preventScroll: true }); }); // so arrow keys then steer instead of scrolling the page
+    b.addEventListener('pointerup', off); b.addEventListener('pointerleave', off); b.addEventListener('pointercancel', off);
     b.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { on(e); } });
     b.addEventListener('keyup', function (e) { if (e.key === 'Enter' || e.key === ' ') off(); });
     b.addEventListener('blur', off);

@@ -29,7 +29,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Baloo+2:wght@500;600;700;800&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/cookie-banner.css?v=2">
-<link rel="stylesheet" href="/savesanta/savesanta.css?v=3">
+<link rel="stylesheet" href="/savesanta/savesanta.css?v=4">
 </head>
 <body>
 <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:8px;background:#39FF7A;color:#050E05;padding:10px 16px;border-radius:8px;font-weight:700;z-index:10000">Skip to main content</a>
@@ -98,9 +98,9 @@
     <div class="sv-demo-copy">
       <p class="sv-eyebrow">Play a little demo</p>
       <h2 id="play-h">Can you get Rudolph to Santa?</h2>
-      <p class="lead">This small maze is just a taste of the game. Rudolph&rsquo;s glowing nose lights the way, so follow the glow, reach Santa and break his chains.</p>
+      <p class="lead">This maze is just a taste of the game. Rudolph&rsquo;s glowing nose lights the way, so follow the glow, reach Santa and break his chains.</p>
       <ul class="sv-list">
-        <li><strong>Keyboard:</strong> click the maze, then use the arrow keys or W, A, S, D.</li>
+        <li><strong>Keyboard:</strong> click the maze, then tap or hold the arrow keys or W, A, S, D.</li>
         <li><strong>Touch or mouse:</strong> tap &ldquo;Tap to play&rdquo;, then drag in the direction you want Rudolph to roll.</li>
         <li><strong>On a phone:</strong> tap &ldquo;Steer by tilting&rdquo; to roll Rudolph by leaning your phone, like the real game.</li>
         <li>Stuck? Switch on Reindeer Help and his glow reaches further.</li>
@@ -110,11 +110,12 @@
     <div class="sv-game" id="sv-game">
       <div class="sv-bar"><label for="sv-size">Maze size</label><select id="sv-size"><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
       <div class="sv-stage">
-        <canvas tabindex="0" role="application" aria-label="Save Santa demo maze. Use the arrow keys to roll Rudolph to Santa. Press Escape to leave the maze." width="400" height="570"></canvas>
+        <canvas tabindex="0" role="application" aria-label="Save Santa demo maze. Use the arrow keys to roll Rudolph to Santa. Tap a key for a nudge or hold it to keep rolling. Press Escape to leave the maze." width="400" height="570"></canvas>
         <div class="sv-over" data-over="start"><button type="button" class="sv-btn gold" data-start>Tap to play</button><p>Roll Rudolph to Santa</p></div>
         <div class="sv-over" data-over="win" hidden role="group" aria-label="You saved Santa"><h3>You saved Santa!</h3><p data-win-text></p><button type="button" class="sv-btn gold" data-again>Play again</button><a class="sv-btn" href="#get">Play the full game</a></div>
       </div>
       <div class="sv-pad" role="group" aria-label="Steering buttons"><button type="button" class="up" data-dir="up" aria-label="Roll up">&uarr;</button><button type="button" class="left" data-dir="left" aria-label="Roll left">&larr;</button><button type="button" class="down" data-dir="down" aria-label="Roll down">&darr;</button><button type="button" class="right" data-dir="right" aria-label="Roll right">&rarr;</button></div>
+      <p class="sv-hint">Tap or hold an arrow to roll</p>
       <div class="sv-tools"><button type="button" data-help aria-pressed="false">Reindeer Help</button><button type="button" data-tilt aria-pressed="false" hidden>Steer by tilting</button><button type="button" data-new>New maze</button></div>
       <p class="sv-status" role="status" aria-live="polite"></p>
     </div>
@@ -149,11 +150,11 @@
   <p class="lead">Start with Easy, then step up when you are ready.</p>
   <div class="sv-grid four">
     <div class="sv-card free"><span class="sv-tag free">Free</span><h3>Easy</h3><p>The friendly place to start. Free for everyone.</p></div>
-    <div class="sv-card"><span class="sv-tag pass">Christmas Pass</span><h3>Medium</h3><p>A step up, once Easy feels comfortable.</p></div>
-    <div class="sv-card"><span class="sv-tag pass">Christmas Pass</span><h3>Hard</h3><p>A real test of steady hands and a good eye for the path.</p></div>
-    <div class="sv-card"><span class="sv-tag pass">Christmas Pass</span><h3>Extreme</h3><p>The icy maze at its trickiest, for the brave.</p></div>
+    <div class="sv-card"><span class="sv-tag pass">Christmas Pass</span><h3>Medium</h3><p>A step up, once Easy feels comfortable.</p><p class="sv-price">&pound;0.99 in the UK, one payment for all 3</p></div>
+    <div class="sv-card"><span class="sv-tag pass">Christmas Pass</span><h3>Hard</h3><p>A real test of steady hands and a good eye for the path.</p><p class="sv-price">&pound;0.99 in the UK, one payment for all 3</p></div>
+    <div class="sv-card"><span class="sv-tag pass">Christmas Pass</span><h3>Extreme</h3><p>The icy maze at its trickiest, for the brave.</p><p class="sv-price">&pound;0.99 in the UK, one payment for all 3</p></div>
   </div>
-    <div class="sv-note"><p>A one-time <strong>Christmas Pass</strong> unlocks Medium, Hard, Extreme and the Christmas finale. It is not a subscription. Easy stays free.</p></div>
+    <div class="sv-note"><p>A one-time <strong>Christmas Pass</strong> (&pound;0.99 in the UK) unlocks Medium, Hard, Extreme and the Christmas finale. It is not a subscription. Easy stays free.</p></div>
 </div></section>
 
 <section class="sv-sec sv-dark" id="features" aria-labelledby="features-h"><div class="sv-in">
@@ -175,7 +176,7 @@
   <p class="lead">Save Santa is free to download, and made to be calm for children and easy for parents to trust.</p>
   <div class="sv-grid two">
     <div class="sv-card"><h3>No ads</h3><p>No ads, ever. Just Santa, Rudolph and the maze.</p></div>
-    <div class="sv-card"><h3>No tracking, no accounts</h3><p>No analytics, no sign-in, and we never ask for a child&rsquo;s name, email address or location.</p></div>
+    <div class="sv-card"><h3>No tracking, no accounts</h3><p>No analytics in the game, no sign-in, and we never ask for a child&rsquo;s name, email address or location.</p></div>
     <div class="sv-card"><h3>A grown-ups check</h3><p>A check sits in front of purchases and in front of links that leave the game.</p></div>
     <div class="sv-card"><h3>Payments through Apple or Google</h3><p>We never see your card details. On iPhone and iPad, the Christmas Pass works with Family Sharing.</p></div>
   </div>
@@ -191,15 +192,15 @@
 
 <section class="sv-sec sv-ice sv-faq" id="faq" aria-labelledby="faq-h"><div class="sv-in">
   <h2 id="faq-h">Quick answers</h2>
-  <details><summary>Is Save Santa free?</summary><div><p>It is free to download and Easy is free to play. A one-time Christmas Pass unlocks Medium, Hard, Extreme and the Christmas finale. There are no ads.</p></div></details>
+  <details><summary>Is Save Santa free?</summary><div><p>It is free to download and Easy is free to play. A one-time Christmas Pass (&pound;0.99 in the UK, shown in your local currency in the store) unlocks Medium, Hard, Extreme and the Christmas finale. There are no ads.</p></div></details>
   <details><summary>Can my child buy something by accident?</summary><div><p>No. A grown-ups check sits in front of purchases and links out of the game, and the App Store and Google Play have their own family controls on top.</p></div></details>
-  <details><summary>Does it track my child or need an account?</summary><div><p>No. There is no analytics, no tracking and no accounts. We do not collect personal data.</p></div></details>
+  <details><summary>Does it track my child or need an account?</summary><div><p>No. The game has no analytics, no tracking and no accounts, and it does not collect personal data. This website is separate: it uses optional analytics cookies, and only if you accept them.</p></div></details>
   <details><summary>Which phones does it run on?</summary><div><p>iPhone (it also plays on iPad) and Android phones.</p></div></details>
   <p style="margin-top:18px"><a href="/savesanta/faq/">See all the questions in the full FAQ</a></p>
 </div></section>
 
 <section class="sv-end" id="get" aria-labelledby="end-h"><div class="sv-in">
-  <h2 id="end-h">Save Santa this December</h2>
+  <h2 id="end-h">Ready to save Santa?</h2>
   <p>Save Santa: Christmas Maze is out now on the App Store and Google Play. Free to download, with no ads and no tracking.</p>
   <div class="sv-stores" role="group" aria-label="Store availability"><a class="sv-store" href="https://apps.apple.com/app/id942528532" rel="noopener"><small>Download on the</small>App Store</a><a class="sv-store" href="https://play.google.com/store/apps/details?id=com.si187apps.savesanta" rel="noopener"><small>Get it on</small>Google Play</a></div>
   <div class="sv-btns" style="margin-top:14px"><a class="sv-btn" href="/#waitlist">Get studio updates</a><a class="sv-btn" href="/savesanta/faq/">FAQ</a><a class="sv-btn" href="/savesanta/support/">Support</a><a class="sv-btn" href="/savesanta/privacy/">Privacy</a></div>
@@ -304,7 +305,7 @@ document.getElementById('nav-toggle-btn').addEventListener('click', () => { mobi
 function closeMobileNav() { mobileNav.classList.remove('open'); document.body.style.overflow = ''; }
 document.getElementById('mobile-nav-close').addEventListener('click', closeMobileNav);
 </script>
-<script src="/savesanta/demo.js?v=2" defer></script>
+<script src="/savesanta/demo.js?v=3" defer></script>
 <script>
 // Promo video: show the section only if the file exists (it is added after launch prep).
 (function(){var s=document.getElementById('video');if(!s)return;
